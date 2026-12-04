@@ -5,7 +5,7 @@
   "version_filter": {
     "enabled": true,
     "min_app_version": 15,
-    "max_app_version": 89
+    "max_app_version": 90
   },
   "languages": {
     "en": {
