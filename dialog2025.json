@@ -2,6 +2,11 @@
   "showDialogLogin": true,
   "showDialogMain": false,
   "dialogClosedVisible": true,
+  "version_filter": {
+    "enabled": true,
+    "min_app_version": 15,
+    "max_app_version": 89
+  },
   "languages": {
     "en": {
     "title": "Temporary Fix for Login Issue (Update Coming Soon)",
