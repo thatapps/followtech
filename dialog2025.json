@@ -1,26 +1,272 @@
 {
-  "showDialogLogin": false,
+  "showDialogLogin": true,
   "showDialogMain": false,
   "dialogClosedVisible": true,
   "languages": {
     "en": {
-      "title": "Welcome",
-      "text": "Hello, welcome!",
-      "buttonText": "OK",
-      "dialogClosedText": "Close"
-    },
-    "de": {
-      "title": "Willkommen",
-      "text": "Hallo, willkommen!",
-      "buttonText": "OK",
-      "dialogClosedText": "Schließen"
-    }
+    "title": "Temporary Fix for Login Issue (Update Coming Soon)",
+    "text": "We are currently experiencing a minor login glitch and are actively working on a permanent fix. An app update resolving this issue will be released in the next few hours.\nIn the meantime, please follow these quick steps to access your account:\n1. Log in to the app as usual.\n2. Once your profile loads, close the app completely (swipe it away from your recent apps).\n3. Reopen the app, and your profile will load normally.\nThank you for your patience and understanding!",
+    "buttonText": "OK",
+    "dialogClosedText": "Close"
   },
-  "imageUrl": "https://example.com/image.jpg",
-  "buttonLink": "https://example.com",
+  "de": {
+    "title": "Vorübergehende Lösung für Anmeldeproblem (Update folgt in Kürze)",
+    "text": "Derzeit tritt ein kleineres Anmeldeproblem auf, und wir arbeiten aktiv an einer dauerhaften Lösung. Ein App-Update, das dieses Problem behebt, wird in den nächsten Stunden veröffentlicht.\nBitte befolgen Sie in der Zwischenzeit diese kurzen Schritte, um auf Ihr Konto zuzugreifen:\n1. Melden Sie sich wie gewohnt in der App an.\n2. Sobald Ihr Profil geladen ist, schließen Sie die App vollständig (wischen Sie sie aus Ihren zuletzt verwendeten Apps weg).\n3. Öffnen Sie die App erneut, und Ihr Profil wird normal geladen.\nVielen Dank für Ihre Geduld und Ihr Verständnis!",
+    "buttonText": "OK",
+    "dialogClosedText": "Schließen"
+  },
+  "hi": {
+    "title": "लॉगिन समस्या के लिए अस्थायी समाधान (अपडेट जल्द आ रहा है)",
+    "text": "हमें वर्तमान में एक छोटी सी लॉगिन समस्या का सामना करना पड़ रहा है और हम इसके स्थायी समाधान पर सक्रिय रूप से काम कर रहे हैं। इस समस्या को हल करने वाला एक ऐप अपडेट अगले कुछ घंटों में जारी किया जाएगा।\nइस बीच, अपने खाते तक पहुँचने के लिए कृपया इन त्वरित चरणों का पालन करें:\n1. हमेशा की तरह ऐप में लॉग इन करें।\n2. आपकी प्रोफ़ाइल लोड होने के बाद, ऐप को पूरी तरह से बंद कर दें (इसे अपने हाल के ऐप्स से स्वाइप करके हटा दें)।\n3. ऐप को फिर से खोलें, और आपकी प्रोफ़ाइल सामान्य रूप से लोड हो जाएगी।\nआपके धैर्य और समझ के लिए धन्यवाद!",
+    "buttonText": "ठीक है",
+    "dialogClosedText": "बंद करें"
+  },
+  "be": {
+    "title": "Часовае выпраўленне праблемы з уваходам (абнаўленне хутка выйдзе)",
+    "text": "У цяперашні час у нас узнік невялікі збой пры ўваходзе, і мы актыўна працуем над яго пастаянным выпраўленнем. Абнаўленне праграмы, якое вырашае гэтую праблему, выйдзе ў бліжэйшыя некалькі гадзін.\nТым часам выканайце наступныя хуткія крокі, каб атрымаць доступ да свайго ўліковага запісу:\n1. Увайдзіце ў праграму як звычайна.\n2. Пасля загрузкі вашага профілю цалкам закрыйце праграму (змахніце яе са спісу нядаўніх праграм).\n3. Зноў адкрыйце праграму, і ваш профіль загрузіцца ў звычайным рэжыме.\nДзякуй за ваша цярпенне і разуменне!",
+    "buttonText": "ОК",
+    "dialogClosedText": "Закрыць"
+  },
+  "fi": {
+    "title": "Väliaikainen korjaus kirjautumisongelmaan (päivitys tulossa pian)",
+    "text": "Meillä on tällä hetkellä pieni kirjautumishäiriö, ja työskentelemme aktiivisesti pysyvän korjauksen parissa. Ongelman ratkaiseva sovelluspäivitys julkaistaan muutaman tunnin kuluessa.\nSillä välin voit käyttää tiliäsi noudattamalla näitä nopeita ohjeita:\n1. Kirjaudu sovellukseen tavalliseen tapaan.\n2. Kun profiilisi on latautunut, sulje sovellus kokonaan (pyyhkäise se pois viimeisimmistä sovelluksista).\n3. Avaa sovellus uudelleen, niin profiilisi latautuu normaalisti.\nKiitos kärsivällisyydestäsi ja ymmärryksestäsi!",
+    "buttonText": "OK",
+    "dialogClosedText": "Sulje"
+  },
+  "ru": {
+    "title": "Временное решение проблемы со входом (обновление скоро выйдет)",
+    "text": "В настоящее время наблюдается небольшой сбой при входе в систему, и мы активно работаем над его окончательным исправлением. Обновление приложения, устраняющее эту проблему, выйдет в ближайшие несколько часов.\nА пока выполните следующие простые действия, чтобы войти в свой аккаунт:\n1. Войдите в приложение как обычно.\n2. Как только ваш профиль загрузится, полностью закройте приложение (смахните его из списка недавних приложений).\n3. Снова откройте приложение, и ваш профиль загрузится в обычном режиме.\nСпасибо за ваше терпение и понимание!",
+    "buttonText": "ОК",
+    "dialogClosedText": "Закрыть"
+  },
+  "pt": {
+    "title": "Correção temporária para problema de login (Atualização em breve)",
+    "text": "Estamos enfrentando uma pequena falha de login no momento e trabalhando ativamente em uma correção permanente. Uma atualização do aplicativo que resolve esse problema será lançada nas próximas horas.\nEnquanto isso, siga estas etapas rápidas para acessar sua conta:\n1. Faça login no aplicativo normalmente.\n2. Assim que seu perfil carregar, feche o aplicativo completamente (deslize-o para fora dos seus aplicativos recentes).\n3. Reabra o aplicativo e seu perfil será carregado normalmente.\nObrigado pela sua paciência e compreensão!",
+    "buttonText": "OK",
+    "dialogClosedText": "Fechar"
+  },
+  "bg": {
+    "title": "Временно решение за проблем с влизането (Очаквайте актуализация скоро)",
+    "text": "В момента изпитваме малък проблем с влизането и работим активно по окончателното му отстраняване. Актуализация на приложението, решаваща този проблем, ще бъде пусната през следващите няколко часа.\nМеждувременно, моля, следвайте тези бързи стъпки за достъп до вашия акаунт:\n1. Влезте в приложението както обикновено.\n2. След като профилът ви се зареди, затворете приложението напълно (плъзнете го от списъка с последните приложения).\n3. Отворете отново приложението и профилът ви ще се зареди нормално.\nБлагодарим ви за търпението и разбирането!",
+    "buttonText": "ОК",
+    "dialogClosedText": "Затвори"
+  },
+  "fil": {
+    "title": "Pansamantalang Ayos para sa Isyu sa Pag-login (Malapit na ang Update)",
+    "text": "Kasalukuyan kaming nakakaranas ng maliit na aberya sa pag-login at aktibong gumagawa ng permanenteng solusyon. Maglalabas ng update sa app na lulutas sa isyung ito sa susunod na ilang oras.\nPansamantala, mangyaring sundin ang mabilisang mga hakbang na ito upang ma-access ang iyong account:\n1. Mag-log in sa app gaya ng dati.\n2. Kapag nag-load na ang iyong profile, isara nang buo ang app (i-swipe ito palayo mula sa iyong mga kamakailang app).\n3. Buksan muli ang app, at maglo-load nang normal ang iyong profile.\nSalamat sa iyong pasensya at pang-unawa!",
+    "buttonText": "OK",
+    "dialogClosedText": "Isara"
+  },
+  "lt": {
+    "title": "Laikinas prisijungimo problemos sprendimas (atnaujinimas jau netrukus)",
+    "text": "Šiuo metu susiduriame su nedideliu prisijungimo sutrikimu ir aktyviai dirbame prie nuolatinio jo sprendimo. Programėlės atnaujinimas, išsprendžiantis šią problemą, bus išleistas per artimiausias kelias valandas.\nTuo tarpu atlikite šiuos trumpus veiksmus, kad pasiektumėte savo paskyrą:\n1. Prisijunkite prie programėlės kaip įprasta.\n2. Kai jūsų profilis bus įkeltas, visiškai uždarykite programėlę (nubraukite ją iš paskutinių programėlių sąrašo).\n3. Vėl atidarykite programėlę ir jūsų profilis bus įkeltas įprastai.\nDėkojame už jūsų kantrybę ir supratingumą!",
+    "buttonText": "Gerai",
+    "dialogClosedText": "Uždaryti"
+  },
+  "hr": {
+    "title": "Privremeno rješenje za problem s prijavom (ažuriranje uskoro stiže)",
+    "text": "Trenutačno imamo manjih poteškoća s prijavom i aktivno radimo na trajnom rješenju. Ažuriranje aplikacije koje rješava ovaj problem bit će objavljeno u sljedećih nekoliko sati.\nU međuvremenu slijedite ove brze korake za pristup svom računu:\n1. Prijavite se u aplikaciju kao i obično.\n2. Nakon što se vaš profil učita, u potpunosti zatvorite aplikaciju (uklonite je iz nedavnih aplikacija).\n3. Ponovno otvorite aplikaciju i vaš će se profil normalno učitati.\nHvala vam na strpljenju i razumijevanju!",
+    "buttonText": "U redu",
+    "dialogClosedText": "Zatvori"
+  },
+  "fr": {
+    "title": "Solution temporaire au problème de connexion (mise à jour prochaine)",
+    "text": "Nous rencontrons actuellement un léger problème de connexion et travaillons activement à un correctif permanent. Une mise à jour de l'application résolvant ce problème sera publiée dans les prochaines heures.\nEn attendant, veuillez suivre ces étapes rapides pour accéder à votre compte :\n1. Connectez-vous à l'application comme d'habitude.\n2. Une fois votre profil chargé, fermez complètement l'application (faites-la glisser hors de vos applications récentes).\n3. Rouvrez l'application et votre profil se chargera normalement.\nMerci pour votre patience et votre compréhension !",
+    "buttonText": "OK",
+    "dialogClosedText": "Fermer"
+  },
+  "hu": {
+    "title": "Ideiglenes megoldás a bejelentkezési problémára (hamarosan érkezik a frissítés)",
+    "text": "Jelenleg kisebb bejelentkezési hibát tapasztalunk, és aktívan dolgozunk a végleges javításon. A problémát megoldó alkalmazásfrissítés a következő néhány órában jelenik meg.\nAddig is kérjük, kövesse ezeket a gyors lépéseket a fiókja eléréséhez:\n1. Jelentkezzen be az alkalmazásba a szokásos módon.\n2. Miután a profilja betöltődött, zárja be teljesen az alkalmazást (húzza el a legutóbbi alkalmazások közül).\n3. Nyissa meg újra az alkalmazást, és a profilja a megszokott módon betöltődik.\nKöszönjük türelmét és megértését!",
+    "buttonText": "OK",
+    "dialogClosedText": "Bezárás"
+  },
+  "uk": {
+    "title": "Тимчасове вирішення проблеми зі входом (оновлення незабаром)",
+    "text": "Наразі спостерігається незначний збій під час входу в систему, і ми активно працюємо над його остаточним виправленням. Оновлення додатку, яке усуває цю проблему, вийде протягом найближчих кількох годин.\nТим часом виконайте ці швидкі кроки, щоб отримати доступ до свого облікового запису:\n1. Увійдіть у додаток як зазвичай.\n2. Щойно ваш профіль завантажиться, повністю закрийте додаток (змахніть його зі списку нещодавніх додатків).\n3. Знову відкрийте додаток, і ваш профіль завантажиться у звичайному режимі.\nДякуємо за ваше терпіння та розуміння!",
+    "buttonText": "ОК",
+    "dialogClosedText": "Закрити"
+  },
+  "sk": {
+    "title": "Dočasné riešenie problému s prihlásením (aktualizácia už čoskoro)",
+    "text": "Momentálne evidujeme menšiu chybu pri prihlasovaní a aktívne pracujeme na jej trvalom odstránení. Aktualizácia aplikácie, ktorá tento problém vyrieši, bude vydaná v priebehu niekoľkých hodín.\nMedzitým postupujte podľa týchto rýchlych krokov na prístup k svojmu účtu:\n1. Prihláste sa do aplikácie ako zvyčajne.\n2. Po načítaní vášho profilu aplikáciu úplne zatvorte (potiahnutím ju odstráňte z nedávnych aplikácií).\n3. Znova otvorte aplikáciu a váš profil sa načíta normálne.\nĎakujeme za vašu trpezlivosť a pochopenie!",
+    "buttonText": "OK",
+    "dialogClosedText": "Zavrieť"
+  },
+  "sl": {
+    "title": "Začasna rešitev težave s prijavo (posodobitev bo kmalu na voljo)",
+    "text": "Trenutno imamo manjšo težavo s prijavo in aktivno delamo na trajni rešitvi. Posodobitev aplikacije, ki bo odpravila to težavo, bo na voljo v naslednjih nekaj urah.\nMedtem sledite tem hitrim korakom za dostop do svojega računa:\n1. Prijavite se v aplikacijo kot običajno.\n2. Ko se vaš profil naloži, popolnoma zaprite aplikacijo (podrsajte jo iz seznama nedavnih aplikacij).\n3. Ponovno odprite aplikacijo in vaš profil se bo naložil normalno.\nHvala za vašo potrpežljivost in razumevanje!",
+    "buttonText": "V redu",
+    "dialogClosedText": "Zapri"
+  },
+  "ca": {
+    "title": "Solució temporal per al problema d'inici de sessió (actualització aviat)",
+    "text": "Actualment estem experimentant un petit error d'inici de sessió i estem treballant activament en una solució permanent. En les properes hores es publicarà una actualització de l'aplicació que resoldrà aquest problema.\nMentrestant, seguiu aquests passos ràpids per accedir al vostre compte:\n1. Inicieu la sessió a l'aplicació com de costum.\n2. Un cop carregat el vostre perfil, tanqueu completament l'aplicació (llisqueu-la fora de les aplicacions recents).\n3. Torneu a obrir l'aplicació i el vostre perfil es carregarà amb normalitat.\nGràcies per la vostra paciència i comprensió!",
+    "buttonText": "D'acord",
+    "dialogClosedText": "Tanca"
+  },
+  "mk": {
+    "title": "Привремено решение за проблемот со најавување (ажурирањето доаѓа наскоро)",
+    "text": "Моментално имаме мал проблем со најавувањето и активно работиме на трајно решение. Ажурирањето на апликацијата што го решава овој проблем ќе биде објавено во следните неколку часа.\nВо меѓувреме, следете ги овие брзи чекори за да пристапите до вашата сметка:\n1. Најавете се во апликацијата како и обично.\n2. Откако ќе се вчита вашиот профил, целосно затворете ја апликацијата (повлечете ја од неодамнешните апликации).\n3. Повторно отворете ја апликацијата и вашиот профил ќе се вчита нормално.\nВи благодариме за трпението и разбирањето!",
+    "buttonText": "Во ред",
+    "dialogClosedText": "Затвори"
+  },
+  "sq": {
+    "title": "Zgjidhje e përkohshme për problemin e hyrjes (Përditësimi vjen së shpejti)",
+    "text": "Aktualisht po hasim një problem të vogël me hyrjen dhe po punojmë aktivisht për një zgjidhje të përhershme. Një përditësim i aplikacionit që zgjidh këtë problem do të publikohet në orët e ardhshme.\nNdërkohë, ju lutemi ndiqni këto hapa të shpejtë për të hyrë në llogarinë tuaj:\n1. Hyni në aplikacion si zakonisht.\n2. Pasi të ngarkohet profili juaj, mbylleni plotësisht aplikacionin (fshijeni atë nga aplikacionet e fundit).\n3. Rihapni aplikacionin dhe profili juaj do të ngarkohet normalisht.\nFaleminderit për durimin dhe mirëkuptimin tuaj!",
+    "buttonText": "OK",
+    "dialogClosedText": "Mbyll"
+  },
+  "ml": {
+    "title": "ലോഗിൻ പ്രശ്നത്തിനുള്ള താൽക്കാലിക പരിഹാരം (അപ്‌ഡേറ്റ് ഉടൻ വരുന്നു)",
+    "text": "ഞങ്ങൾ നിലവിൽ ഒരു ചെറിയ ലോഗിൻ തകരാർ നേരിടുന്നുണ്ട്, ഇതിന് ശാശ്വതമായ പരിഹാരം കാണുന്നതിനായി സജീവമായി പ്രവർത്തിച്ചുകൊണ്ടിരിക്കുകയാണ്. ഈ പ്രശ്നം പരിഹരിക്കുന്ന ആപ്പ് അപ്‌ഡേറ്റ് അടുത്ത ഏതാനും മണിക്കൂറുകൾക്കുള്ളിൽ പുറത്തിറങ്ങും.\nഅതുവരെ, നിങ്ങളുടെ അക്കൗണ്ടിലേക്ക് പ്രവേശിക്കാൻ ദയവായി ഈ ലളിതമായ ഘട്ടങ്ങൾ പാലിക്കുക:\n1. പതിവുപോലെ ആപ്പിലേക്ക് ലോഗിൻ ചെയ്യുക.\n2. നിങ്ങളുടെ പ്രൊഫൈൽ ലോഡ് ചെയ്തുകഴിഞ്ഞാൽ, ആപ്പ് പൂർണ്ണമായും ക്ലോസ് ചെയ്യുക (നിങ്ങളുടെ റീസെന്റ് ആപ്പുകളിൽ നിന്ന് ഇത് സ്വൈപ്പ് ചെയ്ത് നീക്കുക).\n3. ആപ്പ് വീണ്ടും തുറക്കുക, അപ്പോൾ നിങ്ങളുടെ പ്രൊഫൈൽ സാധാരണപോലെ ലോഡ് ആകുന്നതാണ്.\nനിങ്ങളുടെ ക്ഷമയ്ക്കും സഹകരണത്തിനും നന്ദി!",
+    "buttonText": "ശരി",
+    "dialogClosedText": "അടയ്ക്കുക"
+  },
+  "sr": {
+    "title": "Привремено решење за проблем са пријављивањем (ажурирање ускоро стиже)",
+    "text": "Тренутно имамо мањи проблем са пријављивањем и активно радимо на трајном решењу. Ажурирање апликације које решава овај проблем биће објављено у наредних неколико сати.\nУ међувремену, пратите ове брзе кораке да бисте приступили свом налогу:\n1. Пријавите се у апликацију као и обично.\n2. Када се ваш профил учита, потпуно затворите апликацију (превуците је из недавних апликација).\n3. Поново отворите апликацију и ваш профил ће се нормално учитати.\nХвала вам на стрпљењу и разумевању!",
+    "buttonText": "У реду",
+    "dialogClosedText": "Затвори"
+  },
+  "sv": {
+    "title": "Tillfällig lösning för inloggningsproblem (uppdatering kommer snart)",
+    "text": "Vi upplever för närvarande ett mindre inloggningsfel och arbetar aktivt med en permanent lösning. En appuppdatering som löser detta problem kommer att släppas inom de närmaste timmarna.\nFölj dessa snabba steg under tiden för att komma åt ditt konto:\n1. Logga in i appen som vanligt.\n2. När din profil har laddats stänger du appen helt (svep bort den från dina senaste appar).\n3. Öppna appen igen så laddas din profil som vanligt.\nTack för ditt tålamod och din förståelse!",
+    "buttonText": "OK",
+    "dialogClosedText": "Stäng"
+  },
+  "ko": {
+    "title": "로그인 문제 임시 해결 방법 (업데이트 예정)",
+    "text": "현재 일시적인 로그인 오류가 발생하여 영구적인 해결을 위해 적극적으로 조치하고 있습니다. 이 문제를 해결하는 앱 업데이트가 몇 시간 내에 출시될 예정입니다.\n그동안 계정에 접속하려면 다음의 간단한 단계를 따라주세요:\n1. 평소처럼 앱에 로그인합니다.\n2. 프로필이 로드되면 앱을 완전히 종료합니다(최근 사용 앱 목록에서 위로 밀어 닫기).\n3. 앱을 다시 열면 프로필이 정상적으로 로드됩니다.\n기다려 주시고 양해해 주셔서 감사합니다!",
+    "buttonText": "확인",
+    "dialogClosedText": "닫기"
+  },
+  "af": {
+    "title": "Tydelike oplossing vir aanmeldprobleem (Opdatering kom binnekort)",
+    "text": "Ons ervaar tans 'n geringe aanmeldprobleem en werk aktief aan 'n permanente oplossing. 'n Toepassing-opdatering wat hierdie probleem oplos, sal binne die volgende paar uur vrygestel word.\nVolg intussen hierdie vinnige stappe om toegang tot jou rekening te kry:\n1. Meld soos gewoonlik by die toepassing aan.\n2. Sodra jou profiel laai, maak die toepassing heeltemal toe (swiep dit weg van jou onlangse toepassings).\n3. Maak die toepassing weer oop, en jou profiel sal normaal laai.\nDankie vir jou geduld en begrip!",
+    "buttonText": "OK",
+    "dialogClosedText": "Maak toe"
+  },
+  "in": {
+    "title": "Perbaikan Sementara untuk Masalah Login (Pembaruan Segera Hadir)",
+    "text": "Saat ini kami sedang mengalami sedikit gangguan login dan sedang aktif mengerjakan perbaikan permanen. Pembaruan aplikasi yang mengatasi masalah ini akan dirilis dalam beberapa jam ke depan.\nSementara itu, silakan ikuti langkah-langkah cepat berikut untuk mengakses akun Anda:\n1. Login ke aplikasi seperti biasa.\n2. Setelah profil Anda dimuat, tutup aplikasi sepenuhnya (geser keluar dari aplikasi terbaru Anda).\n3. Buka kembali aplikasi, dan profil Anda akan dimuat secara normal.\nTerima kasih atas kesabaran dan pengertian Anda!",
+    "buttonText": "OKE",
+    "dialogClosedText": "Tutup"
+  },
+  "ms": {
+    "title": "Penyelesaian Sementara untuk Masalah Log Masuk (Kemas Kini Akan Datang)",
+    "text": "Kami sedang mengalami sedikit gangguan log masuk pada masa ini dan sedang giat mengusahakan penyelesaian kekal. Kemas kini aplikasi yang menyelesaikan masalah ini akan dikeluarkan dalam beberapa jam akan datang.\nSementara itu, sila ikuti langkah pantas ini untuk mengakses akaun anda:\n1. Log masuk ke aplikasi seperti biasa.\n2. Setelah profil anda dimuatkan, tutup aplikasi sepenuhnya (leret keluar daripada aplikasi terbaharu anda).\n3. Buka semula aplikasi, dan profil anda akan dimuatkan seperti biasa.\nTerima kasih atas kesabaran dan pemahaman anda!",
+    "buttonText": "OK",
+    "dialogClosedText": "Tutup"
+  },
+  "el": {
+    "title": "Προσωρινή επίλυση προβλήματος σύνδεσης (Η ενημέρωση έρχεται σύντομα)",
+    "text": "Αυτήν τη στιγμή αντιμετωπίζουμε ένα μικρό σφάλμα σύνδεσης και εργαζόμαστε εντατικά για μια μόνιμη λύση. Μια ενημέρωση της εφαρμογής που επιλύει αυτό το πρόβλημα θα κυκλοφορήσει τις επόμενες ώρες.\nΣτο μεταξύ, ακολουθήστε αυτά τα γρήγορα βήματα για να αποκτήσετε πρόσβαση στον λογαριασμό σας:\n1. Συνδεθείτε στην εφαρμογή όπως συνήθως.\n2. Μόλις φορτώσει το προφίλ σας, κλείστε εντελώς την εφαρμογή (σύρετέ την μακριά από τις πρόσφατες εφαρμογές σας).\n3. Ανοίξτε ξανά την εφαρμογή και το προφίλ σας θα φορτώσει κανονικά.\nΣας ευχαριστούμε για την υπομονή και την κατανόησή σας!",
+    "buttonText": "OK",
+    "dialogClosedText": "Κλείσιμο"
+  },
+  "it": {
+    "title": "Soluzione temporanea per il problema di accesso (Aggiornamento in arrivo)",
+    "text": "Al momento stiamo riscontrando un lieve problema di accesso e stiamo lavorando attivamente a una soluzione definitiva. Nelle prossime ore verrà rilasciato un aggiornamento dell'app che risolverà il problema.\nNel frattempo, segui questi rapidi passaggi per accedere al tuo account:\n1. Accedi all'app come al solito.\n2. Una volta caricato il tuo profilo, chiudi completamente l'app (scorri via dalle app recenti).\n3. Riapri l'app e il tuo profilo si caricherà normalmente.\nGrazie per la pazienza e la comprensione!",
+    "buttonText": "OK",
+    "dialogClosedText": "Chiudi"
+  },
+  "es": {
+    "title": "Solución temporal para el problema de inicio de sesión (actualización próximamente)",
+    "text": "Actualmente estamos experimentando un pequeño fallo al iniciar sesión y estamos trabajando activamente en una solución permanente. En las próximas horas se lanzará una actualización de la aplicación que resolverá este problema.\nMientras tanto, sigue estos sencillos pasos para acceder a tu cuenta:\n1. Inicia sesión en la aplicación como de costumbre.\n2. Una vez que se cargue tu perfil, cierra la aplicación por completo (deslízala hacia afuera desde tus aplicaciones recientes).\n3. Vuelve a abrir la aplicación y tu perfil se cargará con normalidad.\n¡Gracias por tu paciencia y comprensión!",
+    "buttonText": "Aceptar",
+    "dialogClosedText": "Cerrar"
+  },
+  "et": {
+    "title": "Ajutine lahendus sisselogimisprobleemile (värskendus on peagi tulemas)",
+    "text": "Meil esineb praegu väike sisselogimistõrge ja tegeleme aktiivselt püsiva lahenduse leidmisega. Selle probleemi lahendav rakenduse värskendus avaldatakse lähimate tundide jooksul.\nSeniks järgige oma kontole pääsemiseks neid kiireid samme:\n1. Logige rakendusse sisse nagu tavaliselt.\n2. Kui teie profiil on laaditud, sulgege rakendus täielikult (pühkige see hiljutiste rakenduste hulgast minema).\n3. Avage rakendus uuesti ja teie profiil laaditakse tavapäraselt.\nTäname kannatlikkuse ja mõistva suhtumise eest!",
+    "buttonText": "OK",
+    "dialogClosedText": "Sulge"
+  },
+  "cs": {
+    "title": "Dočasné řešení problému s přihlášením (aktualizace již brzy)",
+    "text": "Momentálně evidujeme drobnou chybu při přihlašování a aktivně pracujeme na trvalé opravě. Aktualizace aplikace, která tento problém vyřeší, bude vydána během několika příštích hodin.\nMezitím postupujte podle těchto rychlých kroků pro přístup ke svému účtu:\n1. Přihlaste se do aplikace jako obvykle.\n2. Jakmile se váš profil načte, aplikaci úplně zavřete (přejetím ji odstraňte z nedávných aplikací).\n3. Znovu aplikaci otevřete a váš profil se načte normálně.\nDěkujeme za vaši trpělivost a pochopení!",
+    "buttonText": "OK",
+    "dialogClosedText": "Zavřít"
+  },
+  "eu": {
+    "title": "Saioa hasteko arazoaren behin-behineko konponbidea (eguneraketa laster)",
+    "text": "Une honetan saioa hasteko akats txiki bat izaten ari gara eta behin betiko konponbide batean lanean ari gara. Arazo hau konpontzen duen aplikazioaren eguneraketa bat datozen orduetan kaleratuko da.\nBitartean, jarraitu urrats bizkor hauek zure kontura sartzeko:\n1. Hasi saioa aplikazioan ohi bezala.\n2. Zure profila kargatzen denean, itxi aplikazioa guztiz (irristatu azken aplikazioetatik kanpo).\n3. Ireki berriro aplikazioa, eta zure profila normal kargatuko da.\nEskerrik asko zure pazientziagatik eta ulermenagatik!",
+    "buttonText": "Ados",
+    "dialogClosedText": "Itxi"
+  },
+  "ar": {
+    "title": "حل مؤقت لمشكلة تسجيل الدخول (التحديث قادم قريباً)",
+    "text": "نواجه حالياً خللاً بسيطاً في تسجيل الدخول ونعمل بنشاط على إيجاد حل دائم. سيتم إصدار تحديث للتطبيق يحل هذه المشكلة في غضون الساعات القليلة القادمة.\nفي غضون ذلك، يرجى اتباع هذه الخطوات السريعة للوصول إلى حسابك:\n1. قم بتسجيل الدخول إلى التطبيق كالمعتاد.\n2. بمجرد تحميل ملفك الشخصي، أغلق التطبيق تماماً (اسحبه بعيداً من قائمة التطبيقات الأخيرة).\n3. أعد فتح التطبيق، وسيتم تحميل ملفك الشخصي بشكل طبيعي.\nشكراً لصبركم وتفهمكم!",
+    "buttonText": "موافق",
+    "dialogClosedText": "إغلاق"
+  },
+  "vi": {
+    "title": "Cách khắc phục tạm thời sự cố đăng nhập (Sắp có bản cập nhật)",
+    "text": "Chúng tôi hiện đang gặp sự cố đăng nhập nhỏ và đang tích cực khắc phục triệt để. Bản cập nhật ứng dụng giải quyết vấn đề này sẽ được phát hành trong vài giờ tới.\nTrong thời gian chờ đợi, vui lòng làm theo các bước nhanh sau để truy cập tài khoản của bạn:\n1. Đăng nhập vào ứng dụng như bình thường.\n2. Sau khi hồ sơ của bạn tải xong, hãy đóng hoàn toàn ứng dụng (vuốt tắt ứng dụng khỏi danh sách ứng dụng gần đây).\n3. Mở lại ứng dụng và hồ sơ của bạn sẽ tải bình thường.\nCảm ơn sự kiên nhẫn và thông cảm của bạn!",
+    "buttonText": "OK",
+    "dialogClosedText": "Đóng"
+  },
+  "th": {
+    "title": "วิธีแก้ไขปัญหาการเข้าสู่ระบบชั่วคราว (อัปเดตเร็วๆ นี้)",
+    "text": "ขณะนี้เรากำลังพบข้อผิดพลาดเล็กน้อยในการเข้าสู่ระบบ และกำลังดำเนินการแก้ไขอย่างถาวร แอปอัปเดตที่แก้ไขปัญหานี้จะเปิดให้ใช้งานภายในไม่กี่ชั่วโมงข้างหน้า\nในระหว่างนี้ โปรดทำตามขั้นตอนง่ายๆ เหล่านี้เพื่อเข้าใช้งานบัญชีของคุณ:\n1. เข้าสู่ระบบแอปตามปกติ\n2. เมื่อโปรไฟล์ของคุณโหลดเสร็จแล้ว ให้ปิดแอปโดยสมบูรณ์ (ปัดแอปออกจากรายการแอปล่าสุด)\n3. เปิดแอปขึ้นมาใหม่อีกครั้ง แล้วโปรไฟล์ของคุณจะโหลดตามปกติ\nขอขอบคุณสำหรับความอดทนและความเข้าใจของคุณ!",
+    "buttonText": "ตกลง",
+    "dialogClosedText": "ปิด"
+  },
+  "ja": {
+    "title": "ログイン不具合の一時的な対処法（まもなくアップデート公開）",
+    "text": "現在、ログインに関する軽微な不具合が発生しており、恒久的な修正に向けて対応を進めております。この問題を解決するアプリのアップデートは数時間以内に公開される予定です。\nそれまでの間、以下の手順でアカウントにアクセスしてください：\n1. 通常通りアプリにログインします。\n2. プロフィールが読み込まれたら、アプリを完全に終了します（最近使ったアプリ一覧からスワイプして閉じます）。\n3. アプリを再度開くと、プロフィールが正常に読み込まれます。\nご不便をおかけいたしますが、ご理解とご協力をお願いいたします。",
+    "buttonText": "OK",
+    "dialogClosedText": "閉じる"
+  },
+  "az": {
+    "title": "Giriş problemi üçün müvəqqəti həll (Yeniləmə tezliklə gəlir)",
+    "text": "Hazırda girişlə bağlı kiçik bir nasazlıq yaşanır və biz daimi həll üzərində fəal işləyirik. Bu problemi həll edən tətbiq yeniləməsi yaxın bir neçə saat ərzində yayımlanacaq.\nBu müddət ərzində hesabınıza daxil olmaq üçün bu qısa addımları izləyin:\n1. Həmişəki kimi tətbiqə daxil olun.\n2. Profiliniz yükləndikdən sonra tətbiqi tamamilə bağlayın (son tətbiqlər siyahısından sürüşdürərək çıxarın).\n3. Tətbiqi yenidən açın və profiliniz normal şəkildə yüklənəcək.\nSəbriniz və anlayışınız üçün təşəkkür edirik!",
+    "buttonText": "OK",
+    "dialogClosedText": "Bağla"
+  },
+  "fa": {
+    "title": "راه‌حل موقت برای مشکل ورود به حساب (به‌روزرسانی به‌زودی منتشر می‌شود)",
+    "text": "در حال حاضر با یک اختلال جزئی در ورود به سیستم مواجه هستیم و به‌طور فعال در حال کار بر روی یک راه‌حل دائمی می‌باشیم. به‌روزرسانی برنامه که این مشکل را برطرف می‌کند، طی چند ساعت آینده منتشر خواهد شد.\nدر این میان، لطفاً برای دسترسی به حساب خود این مراحل سریع را دنبال کنید:\n1. طبق معمول وارد برنامه شوید.\n2. پس از بارگذاری پروفایل خود، برنامه را به‌طور کامل ببندید (آن را از لیست برنامه‌های اخیر خود به بیرون بکشید).\n3. برنامه را دوباره باز کنید تا پروفایل شما به‌طور عادی بارگذاری شود.\nاز صبر و شکیبایی شما سپاسگزاریم!",
+    "buttonText": "تأیید",
+    "dialogClosedText": "بستن"
+  },
+  "pl": {
+    "title": "Tymczasowe rozwiązanie problemu z logowaniem (aktualizacja już wkrótce)",
+    "text": "Obecnie występuje drobny błąd logowania i aktywnie pracujemy nad jego trwałym rozwiązaniem. Aktualizacja aplikacji usuwająca ten problem zostanie udostępniona w ciągu najbliższych kilku godzin.\nW międzyczasie wykonaj te krótkie kroki, aby uzyskać dostęp do swojego konta:\n1. Zaloguj się do aplikacji jak zwykle.\n2. Po załadowaniu profilu zamknij aplikację całkowicie (przesuń ją, aby usunąć z listy ostatnich aplikacji).\n3. Otwórz aplikację ponownie, a Twój profil załaduje się normalnie.\nDziękujemy za cierpliwość i wyrozumiałość!",
+    "buttonText": "OK",
+    "dialogClosedText": "Zamknij"
+  },
+  "da": {
+    "title": "Midlertidig løsning på login-problem (opdatering kommer snart)",
+    "text": "Vi oplever i øjeblikket en mindre login-fejl og arbejder aktivt på en permanent løsning. En appopdatering, der løser dette problem, vil blive udgivet inden for de næste par timer.\nI mellemtiden bedes du følge disse hurtige trin for at få adgang til din konto:\n1. Log ind i appen som normalt.\n2. Når din profil er indlæst, skal du lukke appen helt (stryg den væk fra dine seneste apps).\n3. Åbn appen igen, og din profil vil indlæses normalt.\nTak for din tålmodighed og forståelse!",
+    "buttonText": "OK",
+    "dialogClosedText": "Luk"
+  },
+  "ro": {
+    "title": "Soluție temporară pentru problema de conectare (actualizare în curând)",
+    "text": "În prezent întâmpinăm o mică eroare de conectare și lucrăm activ la o remediere permanentă. O actualizare a aplicației care rezolvă această problemă va fi lansată în următoarele câteva ore.\nÎntre timp, te rugăm să urmezi acești pași rapizi pentru a-ți accesa contul:\n1. Conectează-te în aplicație ca de obicei.\n2. După ce profilul tău se încarcă, închide complet aplicația (glisând-o din lista de aplicații recente).\n3. Redeschide aplicația, iar profilul tău se va încărca normal.\nÎți mulțumim pentru răbdare și înțelegere!",
+    "buttonText": "OK",
+    "dialogClosedText": "Închide"
+  },
+  "nl": {
+    "title": "Tijdelijke oplossing voor inlogprobleem (update komt binnenkort)",
+    "text": "We ondervinden momenteel een kleine inlogstoring en werken actief aan een permanente oplossing. Binnen enkele uren wordt een app-update uitgebracht die dit probleem verhelpt.\nVolg in de tussentijd deze snelle stappen om toegang te krijgen tot je account:\n1. Log zoals gewoonlijk in op de app.\n2. Zodra je profiel is geladen, sluit je de app volledig af (veeg deze weg uit je recente apps).\n3. Open de app opnieuw en je profiel wordt normaal geladen.\nBedankt voor je geduld en begrip!",
+    "buttonText": "OK",
+    "dialogClosedText": "Sluiten"
+  },
+  "tr": {
+    "title": "Giriş Sorunu İçin Geçici Çözüm (Güncelleme Yakında)",
+    "text": "Şu anda küçük bir giriş hatası yaşıyoruz ve kalıcı bir çözüm üzerinde aktif olarak çalışıyoruz. Bu sorunu çözen uygulama güncellemesi önümüzdeki birkaç saat içinde yayınlanacaktır.\nBu süre zarfında hesabınıza erişmek için lütfen şu hızlı adımları izleyin:\n1. Uygulamaya her zamanki gibi giriş yapın.\n2. Profiliniz yüklendikten sonra uygulamayı tamamen kapatın (son kullanılan uygulamalardan kaydırarak kapatın).\n3. Uygulamayı yeniden açın; profiliniz normal şekilde yüklenecektir.\nSabrınız ve anlayışınız için teşekkür ederiz!",
+    "buttonText": "Tamam",
+    "dialogClosedText": "Kapat"
+  }
+  },
+  "imageUrl": "https://raw.githubusercontent.com/thatapps/followtech/refs/heads/main/followimages/login_fix_150dp.webp",
+  "buttonLink": "",
   "highlight_search": true,
   "primaryUrl": "https://iproyal.com/ip-lookup/",
   "backupUrl": "https://www.iplocation.net/",
-  "listUpdateThresholdHours": "6",
+  "listUpdateThresholdHours": "12",
   "enableCheckLocation": false
 }
