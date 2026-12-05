@@ -1,274 +1,274 @@
 {
-  "showDialogLogin": false,
+  "showDialogLogin": true,
   "showDialogMain": false,
   "dialogClosedVisible": true,
   "version_filter": {
     "enabled": true,
     "min_app_version": 15,
-    "max_app_version": 90
+    "max_app_version": 91
   },
   "languages": {
-  "en": {
-      "title": "Important Update: Login & Profile Loading Issue Resolved",
-      "text": "A new version of our app is now available on the Google Play Store. This release resolves the recent issue affecting user logins and profile display.\nTo ensure uninterrupted access to your account, please open the Google Play Store and install the latest update at your earliest convenience.\nThank you for your patience.",
-      "buttonText": "Update",
-      "dialogClosedText": "Close"
-    },
-    "de": {
-      "title": "Wichtiges Update: Problem beim Anmelden und Laden des Profils behoben",
-      "text": "Eine neue Version unserer App ist ab sofort im Google Play Store verfügbar. Dieses Update behebt das kürzlich aufgetretene Problem bei der Anmeldung und der Profilanzeige.\nUm einen unterbrechungsfreien Zugriff auf Ihr Konto zu gewährleisten, öffnen Sie bitte den Google Play Store und installieren Sie so bald wie möglich das neueste Update.\nVielen Dank für Ihre Geduld.",
-      "buttonText": "Aktualisieren",
-      "dialogClosedText": "Schließen"
-    },
-    "hi": {
-      "title": "महत्वपूर्ण अपडेट: लॉगिन और प्रोफ़ाइल लोडिंग समस्या का समाधान हो गया है",
-      "text": "हमारे ऐप का एक नया संस्करण अब Google Play Store पर उपलब्ध है। यह रिलीज़ उपयोगकर्ता लॉगिन और प्रोफ़ाइल प्रदर्शन को प्रभावित करने वाली हालिया समस्या को हल करती है।\nअपने खाते तक निर्बाध पहुंच सुनिश्चित करने के लिए, कृपया Google Play Store खोलें और अपनी सुविधानुसार जल्द से जल्द नवीनतम अपडेट इंस्टॉल करें।\nआपके धैर्य के लिए धन्यवाद।",
-      "buttonText": "अपडेट करें",
-      "dialogClosedText": "बंद करें"
-    },
-    "be": {
-      "title": "Важнае абнаўленне: праблема са ўваходам і загрузкай профілю вырашана",
-      "text": "Новая версія нашай праграмы ўжо даступная ў Google Play Store. Гэты выпуск вырашае нядаўнюю праблему, якая закранала ўваход карыстальнікаў і адлюстраванне профілю.\nКаб забяспечыць бесперабойны доступ да вашага акаўнта, калі ласка, адкрыйце Google Play Store і ўсталюйце апошняе абнаўленне як мага хутчэй.\nДзякуй за ваша цярпенне.",
-      "buttonText": "Абнавіць",
-      "dialogClosedText": "Закрыць"
-    },
-    "fi": {
-      "title": "Tärkeä päivitys: Kirjautumis- ja profiilin latausongelma korjattu",
-      "text": "Sovelluksemme uusi versio on nyt saatavilla Google Play Kaupasta. Tämä julkaisu korjaa äskettäisen ongelman, joka vaikutti käyttäjien kirjautumiseen ja profiilin näkymiseen.\nVarmistaaksesi keskeytymättömän pääsyn tilillesi avaa Google Play Kauppa ja asenna uusin päivitys mahdollisimman pian.\nKiitos kärsivällisyydestäsi.",
-      "buttonText": "Päivitä",
-      "dialogClosedText": "Sulje"
-    },
-    "ru": {
-      "title": "Важное обновление: проблема со входом и загрузкой профиля решена",
-      "text": "Новая версия нашего приложения уже доступна в Google Play Store. Этот выпуск устраняет недавнюю проблему, влиявшую на вход пользователей и отображение профиля.\nЧтобы обеспечить бесперебойный доступ к вашему аккаунту, пожалуйста, откройте Google Play Store и установите последнее обновление при первой возможности.\nСпасибо за ваше терпение.",
-      "buttonText": "Обновить",
-      "dialogClosedText": "Закрыть"
-    },
-    "pt": {
-      "title": "Atualização Importante: Problema de Login e Carregamento de Perfil Resolvido",
-      "text": "Uma nova versão do nosso aplicativo já está disponível na Google Play Store. Esta versão resolve o problema recente que afetava o login dos usuários e a exibição do perfil.\nPara garantir acesso ininterrupto à sua conta, abra a Google Play Store e instale a atualização mais recente o mais rápido possível.\nObrigado pela sua paciência.",
-      "buttonText": "Atualizar",
-      "dialogClosedText": "Fechar"
-    },
-    "bg": {
-      "title": "Важна актуализация: Проблемът с влизането и зареждането на профила е разрешен",
-      "text": "Нова версия на нашето приложение вече е налична в Google Play Store. Тази версия отстранява скорошния проблем, засягащ влизането на потребителите и показването на профила.\nЗа да осигурите непрекъснат достъп до акаунта си, моля, отворете Google Play Store и инсталирайте най-новата актуализация при първа възможност.\nБлагодарим ви за търпението.",
-      "buttonText": "Актуализиране",
-      "dialogClosedText": "Затвори"
-    },
-    "fil": {
-      "title": "Mahalagang Update: Nalutas na ang Isyu sa Pag-login at Pag-load ng Profile",
-      "text": "Available na ngayon sa Google Play Store ang isang bagong bersyon ng aming app. Nilulutas ng release na ito ang kamakailang isyu na nakaapekto sa pag-login ng user at pagpapakita ng profile.\nUpang matiyak ang tuluy-tuloy na pag-access sa iyong account, mangyaring buksan ang Google Play Store at i-install ang pinakabagong update sa lalong madaling panahon.\nSalamat sa iyong pasensya.",
-      "buttonText": "I-update",
-      "dialogClosedText": "Isara"
-    },
-    "lt": {
-      "title": "Svarbus atnaujinimas: prisijungimo ir profilio įkėlimo problema išspręsta",
-      "text": "„Google Play“ parduotuvėje jau pasiekiama nauja mūsų programėlės versija. Šis leidimas išsprendžia pastarąją problemą, turėjusią įtakos naudotojų prisijungimui ir profilio rodymui.\nNorėdami užtikrinti nepertraukiamą prieigą prie savo paskyros, atidarykite „Google Play“ parduotuvę ir kuo greičiau įdiekite naujausią atnaujinimą.\nDėkojame už jūsų kantrybę.",
-      "buttonText": "Atnaujinti",
-      "dialogClosedText": "Uždaryti"
-    },
-    "hr": {
-      "title": "Važno ažuriranje: riješen je problem s prijavom i učitavanjem profila",
-      "text": "Nova verzija naše aplikacije sada je dostupna u trgovini Google Play. Ovo izdanje rješava nedavni problem koji je utjecao na prijave korisnika i prikaz profila.\nKako biste osigurali nesmetan pristup svom računu, otvorite trgovinu Google Play i instalirajte najnovije ažuriranje čim budete u mogućnosti.\nHvala vam na strpljenju.",
-      "buttonText": "Ažuriraj",
-      "dialogClosedText": "Zatvori"
-    },
-    "fr": {
-      "title": "Mise à jour importante : problème de connexion et de chargement du profil résolu",
-      "text": "Une nouvelle version de notre application est désormais disponible sur le Google Play Store. Cette version corrige le problème récent affectant la connexion des utilisateurs et l'affichage du profil.\nPour garantir un accès ininterrompu à votre compte, veuillez ouvrir le Google Play Store et installer la dernière mise à jour dès que possible.\nMerci de votre patience.",
-      "buttonText": "Mettre à jour",
-      "dialogClosedText": "Fermer"
-    },
-    "hu": {
-      "title": "Fontos frissítés: A bejelentkezési és profilbetöltési probléma megoldva",
-      "text": "Alkalmazásunk új verziója már elérhető a Google Play Áruházban. Ez a kiadás megoldja a felhasználói bejelentkezést és a profil megjelenítését érintő közelmúltbeli problémát.\nFiókja zavartalan elérésének biztosítása érdekében kérjük, nyissa meg a Google Play Áruházat, és mielőbb telepítse a legújabb frissítést.\nKöszönjük türelmét.",
-      "buttonText": "Frissítés",
-      "dialogClosedText": "Bezárás"
-    },
-    "uk": {
-      "title": "Важливе оновлення: проблему зі входом і завантаженням профілю вирішено",
-      "text": "Нова версія нашого додатка вже доступна в Google Play Store. Цей випуск усуває нещодавню проблему, що впливала на вхід користувачів і відображення профілю.\nЩоб забезпечити безперебійний доступ до вашого облікового запису, будь ласка, відкрийте Google Play Store і встановіть останнє оновлення за першої нагоди.\nДякуємо за ваше терпіння.",
-      "buttonText": "Оновити",
-      "dialogClosedText": "Закрити"
-    },
-    "sk": {
-      "title": "Dôležitá aktualizácia: Problém s prihlásením a načítaním profilu bol vyriešený",
-      "text": "V obchode Google Play je teraz k dispozícii nová verzia našej aplikácie. Toto vydanie rieši nedávny problém ovplyvňujúci prihlasovanie používateľov a zobrazovanie profilu.\nAby ste si zaistili neprerušený prístup k svojmu účtu, otvorte obchod Google Play a nainštalujte najnovšiu aktualizáciu hneď, ako to bude možné.\nĎakujeme za vašu trpezlivosť.",
-      "buttonText": "Aktualizovať",
-      "dialogClosedText": "Zavrieť"
-    },
-    "sl": {
-      "title": "Pomembna posodobitev: težava s prijavo in nalaganjem profila je odpravljena",
-      "text": "V trgovini Google Play je zdaj na voljo nova različica naše aplikacije. Ta izdaja odpravlja nedavno težavo, ki je vplivala na prijave uporabnikov in prikaz profila.\nZa nemoten dostop do svojega računa odprite trgovino Google Play in čim prej namestite najnovejšo posodobitev.\nHvala za vašo potrpežljivost.",
-      "buttonText": "Posodobi",
-      "dialogClosedText": "Zapri"
-    },
-    "ca": {
-      "title": "Actualització important: s'ha resolt el problema d'inici de sessió i càrrega del perfil",
-      "text": "Ja hi ha disponible una nova versió de la nostra aplicació a Google Play Store. Aquesta versió resol el problema recent que afectava l'inici de sessió dels usuaris i la visualització del perfil.\nPer garantir un accés ininterromput al vostre compte, obriu Google Play Store i instal·leu l'última actualització tan aviat com pugueu.\nGràcies per la vostra paciència.",
-      "buttonText": "Actualitza",
-      "dialogClosedText": "Tanca"
-    },
-    "mk": {
-      "title": "Важно ажурирање: Решен е проблемот со најавувањето и вчитувањето на профилот",
-      "text": "Нова верзија на нашата апликација сега е достапна на Google Play Store. Ова издание го решава неодамнешниот проблем што влијаеше на најавувањето на корисниците и прикажувањето на профилот.\nЗа да обезбедите непречен пристап до вашата сметка, ве молиме отворете го Google Play Store и инсталирајте го најновото ажурирање штом ќе можете.\nВи благодариме за трпението.",
-      "buttonText": "Ажурирај",
-      "dialogClosedText": "Затвори"
-    },
-    "sq": {
-      "title": "Përditësim i rëndësishëm: Problemi i hyrjes dhe ngarkimit të profilit u zgjidh",
-      "text": "Një version i ri i aplikacionit tonë është tani i disponueshëm në Google Play Store. Ky publikim zgjidh problemin e fundit që ndikonte në hyrjen e përdoruesve dhe shfaqjen e profilit.\nPër të siguruar akses të pandërprerë në llogarinë tuaj, ju lutemi hapni Google Play Store dhe instaloni përditësimin më të fundit sa më shpejt të jetë e mundur.\nFaleminderit për durimin tuaj.",
-      "buttonText": "Përditëso",
-      "dialogClosedText": "Mbyll"
-    },
-    "ml": {
-      "title": "പ്രധാന അപ്‌ഡേറ്റ്: ലോഗിൻ, പ്രൊഫൈൽ ലോഡിംഗ് പ്രശ്നം പരിഹരിച്ചു",
-      "text": "ഞങ്ങളുടെ ആപ്പിന്റെ പുതിയ പതിപ്പ് ഇപ്പോൾ Google Play Store-ൽ ലഭ്യമാണ്. ഉപയോക്തൃ ലോഗിനുകളെയും പ്രൊഫൈൽ പ്രദർശനത്തെയും ബാധിച്ച സമീപകാല പ്രശ്നം ഈ റിലീസ് പരിഹരിക്കുന്നു.\nനിങ്ങളുടെ അക്കൗണ്ടിലേക്ക് തടസ്സമില്ലാത്ത പ്രവേശനം ഉറപ്പാക്കാൻ, ദയവായി Google Play Store തുറന്ന് എത്രയും വേഗം ഏറ്റവും പുതിയ അപ്‌ഡേറ്റ് ഇൻസ്റ്റാൾ ചെയ്യുക.\nനിങ്ങളുടെ ക്ഷമയ്ക്ക് നന്ദി.",
-      "buttonText": "അപ്‌ഡേറ്റ് ചെയ്യുക",
-      "dialogClosedText": "അടയ്ക്കുക"
-    },
-    "sr": {
-      "title": "Važno ažuriranje: rešen je problem sa prijavljivanjem i učitavanjem profila",
-      "text": "Nova verzija naše aplikacije je sada dostupna u Google Play prodavnici. Ovo izdanje rešava nedavni problem koji je uticao na prijavljivanje korisnika i prikaz profila.\nDa biste obezbedili nesmetan pristup svom nalogu, otvorite Google Play prodavnicu i instalirajte najnovije ažuriranje čim budete u mogućnosti.\nHvala vam na strpljenju.",
-      "buttonText": "Ažuriraj",
-      "dialogClosedText": "Zatvori"
-    },
-    "sv": {
-      "title": "Viktig uppdatering: Problem med inloggning och profilladdning har åtgärdats",
-      "text": "En ny version av vår app finns nu tillgänglig i Google Play Butik. Den här versionen löser det senaste problemet som påverkade användarinloggningar och profilvisning.\nFör att säkerställa oavbruten åtkomst till ditt konto ber vi dig öppna Google Play Butik och installera den senaste uppdateringen så snart som möjligt.\nTack för ditt tålamod.",
-      "buttonText": "Uppdatera",
-      "dialogClosedText": "Stäng"
-    },
-    "ko": {
-      "title": "중요 업데이트: 로그인 및 프로필 로딩 문제 해결",
-      "text": "이제 Google Play 스토어에서 앱의 새 버전을 다운로드할 수 있습니다. 이번 업데이트를 통해 최근 사용자 로그인 및 프로필 표시에 영향을 미쳤던 문제가 해결되었습니다.\n계정에 원활하게 접속하실 수 있도록 가능한 한 빨리 Google Play 스토어를 열어 최신 업데이트를 설치해 주세요.\n기다려 주셔서 감사합니다.",
-      "buttonText": "업데이트",
-      "dialogClosedText": "닫기"
-    },
-    "af": {
-      "title": "Belangrike opdatering: Aanmeld- en profiellaaiprobleem opgelos",
-      "text": "'n Nuwe weergawe van ons toepassing is nou op die Google Play Winkel beskikbaar. Hierdie vrystelling los die onlangse probleem op wat gebruikeraanmeldings en profielvertoning geraak het.\nOm ononderbroke toegang tot jou rekening te verseker, maak asseblief die Google Play Winkel oop en installeer die nuutste opdatering so gou as moontlik.\nDankie vir jou geduld.",
-      "buttonText": "Dateer op",
-      "dialogClosedText": "Sluit"
-    },
-    "in": {
-      "title": "Pembaruan Penting: Masalah Login & Pemuatan Profil Telah Diatasi",
-      "text": "Versi baru aplikasi kami kini tersedia di Google Play Store. Rilis ini mengatasi masalah terbaru yang memengaruhi login pengguna dan tampilan profil.\nUntuk memastikan akses tanpa gangguan ke akun Anda, silakan buka Google Play Store dan instal pembaruan terbaru sesegera mungkin.\nTerima kasih atas kesabaran Anda.",
-      "buttonText": "Perbarui",
-      "dialogClosedText": "Tutup"
-    },
-    "ms": {
-      "title": "Kemas Kini Penting: Isu Log Masuk & Pemuatan Profil Telah Diselesaikan",
-      "text": "Versi baharu aplikasi kami kini tersedia di Google Play Store. Keluaran ini menyelesaikan isu terkini yang menjejaskan log masuk pengguna dan paparan profil.\nUntuk memastikan akses tanpa gangguan kepada akaun anda, sila buka Google Play Store dan pasang kemas kini terkini secepat mungkin.\nTerima kasih atas kesabaran anda.",
-      "buttonText": "Kemas Kini",
-      "dialogClosedText": "Tutup"
-    },
-    "el": {
-      "title": "Σημαντική ενημέρωση: Το πρόβλημα σύνδεσης και φόρτωσης προφίλ επιλύθηκε",
-      "text": "Μια νέα έκδοση της εφαρμογής μας είναι πλέον διαθέσιμη στο Google Play Store. Αυτή η έκδοση επιλύει το πρόσφατο ζήτημα που επηρέαζε τις συνδέσεις χρηστών και την εμφάνιση του προφίλ.\nΓια να διασφαλίσετε απρόσκοπτη πρόσβαση στον λογαριασμό σας, ανοίξτε το Google Play Store και εγκαταστήστε την πιο πρόσφατη ενημέρωση το συντομότερο δυνατό.\nΣας ευχαριστούμε για την υπομονή σας.",
-      "buttonText": "Ενημέρωση",
-      "dialogClosedText": "Κλείσιμο"
-    },
-    "it": {
-      "title": "Aggiornamento importante: problema di accesso e caricamento del profilo risolto",
-      "text": "Una nuova versione della nostra app è ora disponibile su Google Play Store. Questa versione risolve il recente problema che interessava l'accesso degli utenti e la visualizzazione del profilo.\nPer garantire un accesso ininterrotto al tuo account, apri Google Play Store e installa l'ultimo aggiornamento il prima possibile.\nGrazie per la pazienza.",
-      "buttonText": "Aggiorna",
-      "dialogClosedText": "Chiudi"
-    },
-    "es": {
-      "title": "Actualización importante: problema de inicio de sesión y carga de perfil resuelto",
-      "text": "Ya está disponible una nueva versión de nuestra aplicación en Google Play Store. Esta versión resuelve el problema reciente que afectaba al inicio de sesión de los usuarios y a la visualización del perfil.\nPara garantizar un acceso ininterrumpido a tu cuenta, abre Google Play Store e instala la última actualización lo antes posible.\nGracias por tu paciencia.",
-      "buttonText": "Actualizar",
-      "dialogClosedText": "Cerrar"
-    },
-    "et": {
-      "title": "Oluline värskendus: sisselogimise ja profiili laadimise probleem on lahendatud",
-      "text": "Meie rakenduse uus versioon on nüüd saadaval Google Play poes. See väljalase lahendab hiljutise probleemi, mis mõjutas kasutajate sisselogimist ja profiili kuvamist.\nKatkematu juurdepääsu tagamiseks oma kontole avage Google Play pood ja installige esimesel võimalusel uusim värskendus.\nTäname teid kannatlikkuse eest.",
-      "buttonText": "Värskenda",
-      "dialogClosedText": "Sulge"
-    },
-    "cs": {
-      "title": "Důležitá aktualizace: Problém s přihlášením a načítáním profilu byl vyřešen",
-      "text": "V obchodě Google Play je nyní k dispozici nová verze naší aplikace. Toto vydání řeší nedávný problém ovlivňující přihlašování uživatelů a zobrazení profilu.\nAbyste si zajistili nepřerušený přístup ke svému účtu, otevřete obchod Google Play a nainstalujte nejnovější aktualizaci co nejdříve.\nDěkujeme za vaši trpělivost.",
-      "buttonText": "Aktualizovat",
-      "dialogClosedText": "Zavřít"
-    },
-    "eu": {
-      "title": "Eguneratze garrantzitsua: saioa hasteko eta profila kargatzeko arazoa konpondu da",
-      "text": "Gure aplikazioaren bertsio berri bat eskuragarri dago dagoeneko Google Play Store-n. Argitalpen honek erabiltzaileen saio-hasierari eta profilaren bistaratzeari eragiten zion azken arazoa konpontzen du.\nZure konturako sarbide etengabea bermatzeko, ireki Google Play Store eta instalatu azken eguneratzea ahalik eta lasterren.\nEskerrik asko zure pazientziagatik.",
-      "buttonText": "Eguneratu",
-      "dialogClosedText": "Itxi"
-    },
-    "ar": {
-      "title": "تحديث مهم: تم حل مشكلة تسجيل الدخول وتحميل الملف الشخصي",
-      "text": "يتوفر الآن إصدار جديد من تطبيقنا على متجر Google Play. يحل هذا الإصدار المشكلة الأخيرة التي أثرت على تسجيل دخول المستخدمين وعرض الملف الشخصي.\nلضمان الوصول المستمر إلى حسابك، يرجى فتح متجر Google Play وتثبيت أحدث إصدار في أقرب وقت ممكن.\nشكراً لصبركم.",
-      "buttonText": "تحديث",
-      "dialogClosedText": "إغلاق"
-    },
-    "vi": {
-      "title": "Cập nhật quan trọng: Đã khắc phục sự cố đăng nhập và tải hồ sơ",
-      "text": "Phiên bản mới của ứng dụng hiện đã có mặt trên Cửa hàng Google Play. Bản phát hành này khắc phục sự cố gần đây ảnh hưởng đến việc đăng nhập của người dùng và hiển thị hồ sơ.\nĐể đảm bảo quyền truy cập liên tục vào tài khoản của bạn, vui lòng mở Cửa hàng Google Play và cài đặt bản cập nhật mới nhất sớm nhất có thể.\nCảm ơn sự kiên nhẫn của bạn.",
-      "buttonText": "Cập nhật",
-      "dialogClosedText": "Đóng"
-    },
-    "th": {
-      "title": "อัปเดตสำคัญ: แก้ไขปัญหาการเข้าสู่ระบบและการโหลดโปรไฟล์แล้ว",
-      "text": "แอปเวอร์ชันใหม่ของเราพร้อมให้ดาวน์โหลดแล้วบน Google Play Store การอัปเดตนี้แก้ไขปัญหาล่าสุดที่ส่งผลต่อการเข้าสู่ระบบของผู้ใช้และการแสดงผลโปรไฟล์\nเพื่อให้แน่ใจว่าคุณสามารถเข้าใช้งานบัญชีได้อย่างต่อเนื่อง โปรดเปิด Google Play Store และติดตั้งอัปเดตล่าสุดโดยเร็วที่สุด\nขอขอบคุณสำหรับความอดทนของคุณ",
-      "buttonText": "อัปเดต",
-      "dialogClosedText": "ปิด"
-    },
-    "ja": {
-      "title": "重要なお知らせ：ログインおよびプロフィール読み込みの不具合を解消しました",
-      "text": "Google Play ストアにてアプリの最新バージョンが公開されました。このリリースにより、ユーザーのログインおよびプロフィール表示に影響していた最近の不具合が解消されます。\nアカウントへ支障なくアクセスしていただくため、お早めに Google Play ストアを開き、最新のアップデートをインストールしてください。\nご協力いただき誠にありがとうございます。",
-      "buttonText": "アップデート",
-      "dialogClosedText": "閉じる"
-    },
-    "az": {
-      "title": "Vacib yeniləmə: Giriş və profilin yüklənməsi problemi həll edildi",
-      "text": "Tətbiqimizin yeni versiyası artıq Google Play Store-da mövcuddur. Bu buraxılış istifadəçi girişlərinə və profilin göstərilməsinə təsir edən son problemi həll edir.\nHesabınıza fasiləsiz girişi təmin etmək üçün Google Play Store-u açın və ən son yeniləməni mümkün qədər tez quraşdırın.\nSəbriniz üçün təşəkkür edirik.",
-      "buttonText": "Yenilə",
-      "dialogClosedText": "Bağla"
-    },
-    "fa": {
-      "title": "به‌روزرسانی مهم: مشکل ورود به سیستم و بارگذاری پروفایل برطرف شد",
-      "text": "نسخه جدید برنامه ما اکنون در فروشگاه Google Play در دسترس است. این نسخه مشکل اخیر را که بر ورود کاربران و نمایش پروفایل تأثیر گذاشته بود برطرف می‌کند.\nبرای اطمینان از دسترسی بی‌وقفه به حساب خود، لطفاً فروشگاه Google Play را باز کرده و آخرین به‌روزرسانی را در اسرع وقت نصب کنید.\nاز صبر و شکیبایی شما سپاسگزاریم.",
-      "buttonText": "به‌روزرسانی",
-      "dialogClosedText": "بستن"
-    },
-    "pl": {
-      "title": "Ważna aktualizacja: problem z logowaniem i ładowaniem profilu został rozwiązany",
-      "text": "Nowa wersja naszej aplikacji jest już dostępna w sklepie Google Play. To wydanie rozwiązuje niedawny problem wpływający na logowanie użytkowników i wyświetlanie profilu.\nAby zapewnić nieprzerwany dostęp do swojego konta, otwórz sklep Google Play i zainstaluj najnowszą aktualizację w dogodnym dla siebie momencie.\nDziękujemy za cierpliwość.",
-      "buttonText": "Aktualizuj",
-      "dialogClosedText": "Zamknij"
-    },
-    "da": {
-      "title": "Vigtig opdatering: Problem med login og indlæsning af profil er løst",
-      "text": "En ny version af vores app er nu tilgængelig i Google Play Butik. Denne udgivelse løser det seneste problem, der påvirkede brugerlogin og profilvisning.\nFor at sikre uafbrudt adgang til din konto bedes du åbne Google Play Butik og installere den seneste opdatering hurtigst muligt.\nTak for din tålmodighed.",
-      "buttonText": "Opdater",
-      "dialogClosedText": "Luk"
-    },
-    "ro": {
-      "title": "Actualizare importantă: problema de conectare și încărcare a profilului a fost rezolvată",
-      "text": "O nouă versiune a aplicației noastre este acum disponibilă în Magazinul Google Play. Această versiune rezolvă problema recentă care afecta conectarea utilizatorilor și afișarea profilului.\nPentru a asigura accesul neîntrerupt la contul tău, te rugăm să deschizi Magazinul Google Play și să instalezi cea mai recentă actualizare cât mai curând posibil.\nÎți mulțumim pentru răbdare.",
-      "buttonText": "Actualizează",
-      "dialogClosedText": "Închide"
-    },
-    "nl": {
-      "title": "Belangrijke update: probleem met inloggen en laden van profiel opgelost",
-      "text": "Er is nu een nieuwe versie van onze app beschikbaar in de Google Play Store. Deze release lost het recente probleem op dat van invloed was op het inloggen van gebruikers en de profielweergave.\nOm ononderbroken toegang tot je account te garanderen, open je de Google Play Store en installeer je zo snel mogelijk de nieuwste update.\nBedankt voor je geduld.",
-      "buttonText": "Updaten",
-      "dialogClosedText": "Sluiten"
-    },
-    "tr": {
-      "title": "Önemli Güncelleme: Giriş ve Profil Yükleme Sorunu Çözüldü",
-      "text": "Uygulamamızın yeni sürümü artık Google Play Store'da mevcut. Bu sürüm, kullanıcı girişlerini ve profil görüntülemeyi etkileyen son sorunu çözmektedir.\nHesabınıza kesintisiz erişim sağlamak için lütfen Google Play Store'u açın ve en son güncellemeyi en kısa sürede yükleyin.\nSabrınız için teşekkür ederiz.",
-      "buttonText": "Güncelle",
-      "dialogClosedText": "Kapat"
-    }
+"en": {
+    "title": "Login Issue? Quick Fix!",
+    "text": "After logging in, force-close the app completely and reopen it to load your profile. A new update with a permanent fix goes live in a few hours!",
+    "buttonText": "Ok",
+    "dialogClosedText": "Close"
+  },
+  "de": {
+    "title": "Login-Problem? Schnelle Lösung!",
+    "text": "Schließe die App nach dem Login vollständig und öffne sie erneut, um dein Profil zu laden. Ein neues Update mit einer dauerhaften Lösung erscheint in wenigen Stunden!",
+    "buttonText": "OK",
+    "dialogClosedText": "Schließen"
+  },
+  "hi": {
+    "title": "लॉगिन की समस्या? त्वरित समाधान!",
+    "text": "लॉगिन करने के बाद, अपनी प्रोफ़ाइल लोड करने के लिए ऐप को पूरी तरह से बंद करें और फिर से खोलें। स्थायी समाधान के साथ एक नया अपडेट कुछ ही घंटों में लाइव होगा!",
+    "buttonText": "ठीक है",
+    "dialogClosedText": "बंद करें"
+  },
+  "be": {
+    "title": "Праблема са ўваходам? Хуткае рашэнне!",
+    "text": "Пасля ўваходу цалкам закрыйце праграму і адкрыйце яе зноў, каб загрузіць свой профіль. Новае абнаўленне з пастаянным выпраўленнем выйдзе праз некалькі гадзін!",
+    "buttonText": "ОК",
+    "dialogClosedText": "Закрыць"
+  },
+  "fi": {
+    "title": "Kirjautumisongelma? Nopea korjaus!",
+    "text": "Kirjautumisen jälkeen pakota sovellus sulkeutumaan kokonaan ja avaa se uudelleen ladataksesi profiilisi. Pysyvän korjauksen sisältävä päivitys julkaistaan muutaman tunnin kuluttua!",
+    "buttonText": "OK",
+    "dialogClosedText": "Sulje"
+  },
+  "ru": {
+    "title": "Проблема со входом? Быстрое решение!",
+    "text": "После входа принудительно закройте приложение и откройте его снова, чтобы загрузить свой профиль. Новое обновление с постоянным исправлением выйдет через несколько часов!",
+    "buttonText": "ОК",
+    "dialogClosedText": "Закрыть"
+  },
+  "pt": {
+    "title": "Problema no login? Solução rápida!",
+    "text": "Após fazer login, force o fechamento completo do aplicativo e abra-o novamente para carregar seu perfil. Uma nova atualização com a correção definitiva estará disponível em algumas horas!",
+    "buttonText": "OK",
+    "dialogClosedText": "Fechar"
+  },
+  "bg": {
+    "title": "Проблем с влизането? Бързо решение!",
+    "text": "След като влезете, затворете напълно приложението и го отворете отново, за да заредите профила си. Нова актуализация с постоянно решение ще бъде налична след няколко часа!",
+    "buttonText": "ОК",
+    "dialogClosedText": "Затвори"
+  },
+  "fil": {
+    "title": "Isyu sa Pag-login? Mabilisang Solusyon!",
+    "text": "Pagkatapos mag-login, i-force-close nang buo ang app at buksan itong muli upang ma-load ang iyong profile. Ilalabas na ang bagong update na may permanenteng solusyon sa loob ng ilang oras!",
+    "buttonText": "Ok",
+    "dialogClosedText": "Isara"
+  },
+  "lt": {
+    "title": "Prisijungimo problema? Greitas sprendimas!",
+    "text": "Prisijungę visiškai priverstinai uždarykite programėlę ir vėl ją atidarykite, kad įkeltumėte savo profilį. Naujas atnaujinimas su nuolatiniu pataisymu pasirodys po kelių valandų!",
+    "buttonText": "Gerai",
+    "dialogClosedText": "Uždaryti"
+  },
+  "hr": {
+    "title": "Problem s prijavom? Brzo rješenje!",
+    "text": "Nakon prijave prisilno zatvorite aplikaciju u potpunosti i ponovno je otvorite kako biste učitali svoj profil. Novo ažuriranje s trajnim rješenjem stiže za nekoliko sati!",
+    "buttonText": "U redu",
+    "dialogClosedText": "Zatvori"
+  },
+  "fr": {
+    "title": "Problème de connexion ? Solution rapide !",
+    "text": "Après vous être connecté, forcez la fermeture complète de l'application et rouvrez-la pour charger votre profil. Une nouvelle mise à jour avec un correctif permanent sera disponible dans quelques heures !",
+    "buttonText": "OK",
+    "dialogClosedText": "Fermer"
+  },
+  "hu": {
+    "title": "Bejelentkezési hiba? Gyors megoldás!",
+    "text": "Bejelentkezés után zárd be teljesen az alkalmazást, majd nyisd meg újra a profilod betöltéséhez. A végleges javítást tartalmazó új frissítés néhány órán belül elérhető lesz!",
+    "buttonText": "OK",
+    "dialogClosedText": "Bezárás"
+  },
+  "uk": {
+    "title": "Проблема зі входом? Швидке рішення!",
+    "text": "Після входу примусово закрийте додаток повністю та відкрийте його знову, щоб завантажити свій профіль. Нове оновлення з постійним виправленням вийде за кілька годин!",
+    "buttonText": "ОК",
+    "dialogClosedText": "Закрити"
+  },
+  "sk": {
+    "title": "Problém s prihlásením? Rýchle riešenie!",
+    "text": "Po prihlásení aplikáciu úplne vynútene zatvorte a znova ju otvorte, aby sa vám načítal profil. Nová aktualizácia s trvalou opravou bude dostupná o niekoľko hodín!",
+    "buttonText": "OK",
+    "dialogClosedText": "Zavrieť"
+  },
+  "sl": {
+    "title": "Težava s prijavo? Hitra rešitev!",
+    "text": "Po prijavi prisilno popolnoma zaprite aplikacijo in jo znova odprite, da naložite svoj profil. Nova posodobitev s trajnim popravkom bo na voljo čez nekaj ur!",
+    "buttonText": "V redu",
+    "dialogClosedText": "Zapri"
+  },
+  "ca": {
+    "title": "Problema d'inici de sessió? Solució ràpida!",
+    "text": "Després d'iniciar sessió, força el tancament complet de l'aplicació i torna-la a obrir per carregar el teu perfil. En poques hores estarà disponible una nova actualització amb una solució permanent!",
+    "buttonText": "D'acord",
+    "dialogClosedText": "Tanca"
+  },
+  "mk": {
+    "title": "Проблем со најавување? Брзо решение!",
+    "text": "По најавувањето, принудно затворете ја апликацијата целосно и повторно отворете ја за да се вчита вашиот профил. Ново ажурирање со трајно решение ќе биде достапно за неколку часа!",
+    "buttonText": "Во ред",
+    "dialogClosedText": "Затвори"
+  },
+  "sq": {
+    "title": "Problem me hyrjen? Zgjidhje e shpejtë!",
+    "text": "Pasi të hyni, mbylleni plotësisht aplikacionin me forcë dhe hapeni përsëri për të ngarkuar profilin tuaj. Një përditësim i ri me një zgjidhje të përhershme del brenda pak orësh!",
+    "buttonText": "Në rregull",
+    "dialogClosedText": "Mbyll"
+  },
+  "ml": {
+    "title": "ലോഗിൻ പ്രശ്നമാണോ? പെട്ടെന്നുള്ള പരിഹാരം!",
+    "text": "ലോഗിൻ ചെയ്ത ശേഷം, നിങ്ങളുടെ പ്രൊഫൈൽ ലോഡ് ചെയ്യുന്നതിനായി ആപ്പ് പൂർണ്ണമായും ഫോഴ്സ്-ക്ലോസ് ചെയ്ത് വീണ്ടും തുറക്കുക. സ്ഥിരമായ പരിഹാരത്തോടുകൂടിയ പുതിയ അപ്‌ഡേറ്റ് ഏതാനും മണിക്കൂറുകൾക്കുള്ളിൽ ലഭ്യമാകും!",
+    "buttonText": "ശരി",
+    "dialogClosedText": "അടയ്ക്കുക"
+  },
+  "sr": {
+    "title": "Проблем са пријавом? Брзо решење!",
+    "text": "Након пријаве, принудно затворите апликацију у потпуности и поново је отворите да бисте учитали свој профил. Ново ажурирање са трајним решењем биће доступно за неколико сати!",
+    "buttonText": "У реду",
+    "dialogClosedText": "Затвори"
+  },
+  "sv": {
+    "title": "Inloggningsproblem? Snabb lösning!",
+    "text": "När du har loggat in, tvinga fram en fullständig stängning av appen och öppna den igen för att ladda din profil. En ny uppdatering med en permanent lösning släpps om några timmar!",
+    "buttonText": "OK",
+    "dialogClosedText": "Stäng"
+  },
+  "ko": {
+    "title": "로그인 문제가 있나요? 빠른 해결 방법!",
+    "text": "로그인 후 앱을 완전히 강제 종료했다가 다시 열면 프로필이 로드됩니다. 영구적인 수정 사항이 포함된 새 업데이트가 몇 시간 내에 출시됩니다!",
+    "buttonText": "확인",
+    "dialogClosedText": "닫기"
+  },
+  "af": {
+    "title": "Aanmeldingsprobleem? Vinnige Oplossing!",
+    "text": "Nadat jy aangemeld het, dwing die toepassing heeltemal toe en maak dit weer oop om jou profiel te laai. 'n Nuwe opdatering met 'n permanente oplossing word oor 'n paar uur vrygestel!",
+    "buttonText": "OK",
+    "dialogClosedText": "Sluit"
+  },
+  "in": {
+    "title": "Masalah Login? Solusi Cepat!",
+    "text": "Setelah masuk, tutup paksa aplikasi sepenuhnya dan buka kembali untuk memuat profil Anda. Pembaruan baru dengan perbaikan permanen akan tersedia dalam beberapa jam!",
+    "buttonText": "Oke",
+    "dialogClosedText": "Tutup"
+  },
+  "ms": {
+    "title": "Masalah Log Masuk? Penyelesaian Pantas!",
+    "text": "Selepas log masuk, tutup paksa aplikasi sepenuhnya dan buka semula untuk memuatkan profil anda. Kemas kini baharu dengan pembaikan kekal akan dilancarkan dalam beberapa jam!",
+    "buttonText": "OK",
+    "dialogClosedText": "Tutup"
+  },
+  "el": {
+    "title": "Πρόβλημα σύνδεσης; Γρήγορη λύση!",
+    "text": "Αφού συνδεθείτε, κλείστε αναγκαστικά την εφαρμογή εντελώς και ανοίξτε την ξανά για να φορτώσει το προφίλ σας. Μια νέα ενημέρωση με μόνιμη διόρθωση θα κυκλοφορήσει σε λίγες ώρες!",
+    "buttonText": "Εντάξει",
+    "dialogClosedText": "Κλείσιμο"
+  },
+  "it": {
+    "title": "Problemi di accesso? Soluzione rapida!",
+    "text": "Dopo aver effettuato l'accesso, forza la chiusura completa dell'app e riaprila per caricare il tuo profilo. Un nuovo aggiornamento con una soluzione definitiva sarà disponibile tra poche ore!",
+    "buttonText": "OK",
+    "dialogClosedText": "Chiudi"
+  },
+  "es": {
+    "title": "¿Problemas al iniciar sesión? ¡Solución rápida!",
+    "text": "Después de iniciar sesión, fuerza el cierre completo de la aplicación y vuelve a abrirla para cargar tu perfil. ¡En unas horas estará disponible una nueva actualización con una solución permanente!",
+    "buttonText": "Aceptar",
+    "dialogClosedText": "Cerrar"
+  },
+  "et": {
+    "title": "Sisselogimise probleem? Kiire lahendus!",
+    "text": "Pärast sisselogimist sulge rakendus täielikult ja ava see uuesti, et oma profiil laadida. Uus värskendus koos püsiva parandusega avaldatakse mõne tunni pärast!",
+    "buttonText": "OK",
+    "dialogClosedText": "Sulge"
+  },
+  "cs": {
+    "title": "Problém s přihlášením? Rychlé řešení!",
+    "text": "Po přihlášení aplikaci úplně vynuceně ukončete a znovu ji otevřete, aby se vám načetl profil. Nová aktualizace s trvalou opravou vyjde za několik hodin!",
+    "buttonText": "OK",
+    "dialogClosedText": "Zavřít"
+  },
+  "eu": {
+    "title": "Saioa hasteko arazoa? Konponbide azkarra!",
+    "text": "Saioa hasi ondoren, behartu aplikazioa erabat ixtera eta ireki berriro zure profila kargatzeko. Konponbide iraunkorra duen eguneratze berri bat ordu gutxi barru egongo da erabilgarri!",
+    "buttonText": "Ados",
+    "dialogClosedText": "Itxi"
+  },
+  "ar": {
+    "title": "مشكلة في تسجيل الدخول؟ حل سريع!",
+    "text": "بعد تسجيل الدخول، أغلق التطبيق تمامًا بشكل إجباري ثم أعد فتحه لتحميل ملفك الشخصي. سيتوفر تحديث جديد يتضمن حلاً دائمًا خلال ساعات قليلة!",
+    "buttonText": "موافق",
+    "dialogClosedText": "إغلاق"
+  },
+  "vi": {
+    "title": "Lỗi đăng nhập? Cách khắc phục nhanh!",
+    "text": "Sau khi đăng nhập, hãy buộc đóng hoàn toàn ứng dụng và mở lại để tải hồ sơ của bạn. Bản cập nhật mới khắc phục vĩnh viễn lỗi này sẽ ra mắt sau vài giờ nữa!",
+    "buttonText": "OK",
+    "dialogClosedText": "Đóng"
+  },
+  "th": {
+    "title": "พบปัญหาการเข้าสู่ระบบใช่ไหม? วิธีแก้ไขด่วน!",
+    "text": "หลังจากเข้าสู่ระบบแล้ว ให้บังคับปิดแอปโดยสมบูรณ์แล้วเปิดใหม่อีกครั้งเพื่อโหลดโปรไฟล์ของคุณ อัปเดตใหม่ที่จะแก้ไขปัญหานี้อย่างถาวรจะพร้อมใช้งานในอีกไม่กี่ชั่วโมง!",
+    "buttonText": "ตกลง",
+    "dialogClosedText": "ปิด"
+  },
+  "ja": {
+    "title": "ログインできない場合：応急処置のご案内",
+    "text": "ログイン後、アプリを完全に強制終了してから再度開くとプロフィールが読み込まれます。恒久的な修正を含む新しいアップデートは数時間以内に公開されます！",
+    "buttonText": "OK",
+    "dialogClosedText": "閉じる"
+  },
+  "az": {
+    "title": "Giriş problemi? Sürətli həll!",
+    "text": "Daxil olduqdan sonra profilinizi yükləmək üçün tətbiqi tamamilə məcburi bağlayın və yenidən açın. Daimi həlli olan yeni yeniləmə bir neçə saat ərzində yayımlanacaq!",
+    "buttonText": "Oldu",
+    "dialogClosedText": "Bağla"
+  },
+  "fa": {
+    "title": "مشکل در ورود؟ راه‌حل سریع!",
+    "text": "پس از ورود به حساب، برنامه را به‌طور کامل ببندید و دوباره باز کنید تا پروفایل شما بارگذاری شود. به‌روزرسانی جدید با رفع دائمی این مشکل تا چند ساعت دیگر منتشر می‌شود!",
+    "buttonText": "تأیید",
+    "dialogClosedText": "بستن"
+  },
+  "pl": {
+    "title": "Problem z logowaniem? Szybkie rozwiązanie!",
+    "text": "Po zalogowaniu wymuś całkowite zamknięcie aplikacji i otwórz ją ponownie, aby załadować swój profil. Nowa aktualizacja z trwałym rozwiązaniem pojawi się za kilka godzin!",
+    "buttonText": "OK",
+    "dialogClosedText": "Zamknij"
+  },
+  "da": {
+    "title": "Login-problem? Hurtig løsning!",
+    "text": "Når du er logget ind, skal du tvinge appen til at lukke helt og åbne den igen for at indlæse din profil. En ny opdatering med en permanent løsning udkommer om få timer!",
+    "buttonText": "OK",
+    "dialogClosedText": "Luk"
+  },
+  "ro": {
+    "title": "Problemă la conectare? Soluție rapidă!",
+    "text": "După conectare, închide forțat aplicația complet și redeschide-o pentru a-ți încărca profilul. O nouă actualizare cu o remediere permanentă va fi disponibilă în câteva ore!",
+    "buttonText": "OK",
+    "dialogClosedText": "Închide"
+  },
+  "nl": {
+    "title": "Inlogprobleem? Snelle oplossing!",
+    "text": "Sluit de app na het inloggen geforceerd helemaal af en open deze opnieuw om je profiel te laden. Een nieuwe update met een permanente oplossing komt over een paar uur live!",
+    "buttonText": "OK",
+    "dialogClosedText": "Sluiten"
+  },
+  "tr": {
+    "title": "Giriş Sorunu mu Var? Hızlı Çözüm!",
+    "text": "Giriş yaptıktan sonra profilinizi yüklemek için uygulamayı tamamen zorla kapatın ve yeniden açın. Kalıcı çözüm içeren yeni güncelleme birkaç saat içinde yayında olacak!",
+    "buttonText": "Tamam",
+    "dialogClosedText": "Kapat"
+  }
   },
   "imageUrl": "https://raw.githubusercontent.com/thatapps/followtech/refs/heads/main/followimages/login_fix_150dp.webp",
-  "buttonLink": "https://play.google.com/store/apps/details?id=followers.unfollowers.instagram.tracker",
+  "buttonLink": "",
   "highlight_search": true,
   "primaryUrl": "https://iproyal.com/ip-lookup/",
   "backupUrl": "https://www.iplocation.net/",
