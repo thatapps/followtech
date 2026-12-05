@@ -7,6 +7,7 @@
     "min_app_version": 15,
     "max_app_version": 90
   },
+  "languages": {
   "en": {
       "title": "Important Update: Login & Profile Loading Issue Resolved",
       "text": "A new version of our app is now available on the Google Play Store. This release resolves the recent issue affecting user logins and profile display.\nTo ensure uninterrupted access to your account, please open the Google Play Store and install the latest update at your earliest convenience.\nThank you for your patience.",
