@@ -1,5 +1,6 @@
+{
 "login_issue": {
-  "use_default": false,
+  "use_default": true,
   "translations": {
     "en": {
       "title": "Instagram login did not complete",
@@ -10,4 +11,5 @@
       "subtitle": "पहले Instagram में लॉगिन करें। सुरक्षा प्रक्रिया पूरी करने के बाद यहाँ फिर से प्रयास करें।"
     }
   }
+}
 }
