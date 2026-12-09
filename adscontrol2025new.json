@@ -109,6 +109,11 @@
     "followers_graphql_doc_id": "284797047911918316998205836755", 
     "following_graphql_doc_id": "16104639286363954576550227636",
 
+    // true: if GraphQL returns a repeated cursor, restart the affected list
+// once from page 1 using WebView.
+// false: stop the sync and keep the previous saved results.
+"enable_graphql_cursor_webview_recovery": true,
+
 
     "enable_follower_notifications": false, // Enables the background follower check and its reminder notifications
   "follower_check_interval_hours": 8, // Runs the worker every 8 hours (allowed range: 1–168)
