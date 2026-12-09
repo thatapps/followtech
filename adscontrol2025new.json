@@ -103,7 +103,7 @@
 
 
     "use_followers_list_api": false, // Disable the direct API route.
-    "use_followers_list_graphql": false, // Try GraphQL first.
+    "use_followers_list_graphql": true, // Try GraphQL first.
     "use_followers_list_webview": true, // Fall back to WebView if GraphQL fails.
 
     "followers_graphql_doc_id": "284797047911918316998205836755", 
