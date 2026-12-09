@@ -1,0 +1,13 @@
+"login_issue": {
+  "use_default": false,
+  "translations": {
+    "en": {
+      "title": "Instagram login did not complete",
+      "subtitle": "Try signing in through Instagram first. Complete any security prompts, then return here and try again."
+    },
+    "hi": {
+      "title": "Instagram लॉगिन पूरा नहीं हुआ",
+      "subtitle": "पहले Instagram में लॉगिन करें। सुरक्षा प्रक्रिया पूरी करने के बाद यहाँ फिर से प्रयास करें।"
+    }
+  }
+}
