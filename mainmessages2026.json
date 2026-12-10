@@ -11,8 +11,8 @@
       },
       "version_filter": {
         "enabled": true,
-        "min_app_version": 1.85,
-        "max_app_version": 1.91
+        "min_app_version": 88,
+        "max_app_version": 92
       },
       "actions": {
         "learn_more": {
