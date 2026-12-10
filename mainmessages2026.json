@@ -1,24 +1,24 @@
 {
   "main_messages": [
     {
-      "enabled": false,
-      "id": "sync_issue_nov_2026",
+      "enabled": true,
+      "id": "sync_update_dec_2026",
       "style": "warning",
-      "dismissible": true,
+      "dismissible": false,
       "priority": {
         "enabled": true,
         "value": 10
       },
       "version_filter": {
-        "enabled": false,
-        "min_app_version": 120,
-        "max_app_version": 150
+        "enabled": true,
+        "min_app_version": 1.85,
+        "max_app_version": 1.91
       },
       "actions": {
         "learn_more": {
-          "enabled": false,
+          "enabled": true,
           "text": "Learn more",
-          "url": "https://example.com/sync-help"
+          "url": "https://play.google.com/store/apps/details?id=followers.unfollowers.instagram.tracker"
         },
         "contact_us": {
           "enabled": true,
@@ -26,18 +26,266 @@
         }
       },
       "languages": {
-        "en": {
-          "title": "Sync issue",
-          "message": "Sync may be delayed. Please try again later.",
-          "learn_more_text": "Learn more",
-          "contact_us_text": "Contact us"
-        },
-        "hi": {
-          "title": "सिंक समस्या",
-          "message": "सिंक में देरी हो सकती है। कृपया बाद में प्रयास करें।",
-          "learn_more_text": "और जानें",
-          "contact_us_text": "हमसे संपर्क करें"
-        }
+       {
+  "en": {
+    "title": "Important Information",
+    "message": "Sync Working Properly On Version 1.92 Only",
+    "learn_more_text": "Update Now",
+    "contact_us_text": "Contact us"
+  },
+  "de": {
+    "title": "Wichtige Informationen",
+    "message": "Synchronisierung funktioniert nur ab Version 1.92 ordnungsgemäß",
+    "learn_more_text": "Jetzt aktualisieren",
+    "contact_us_text": "Kontaktieren Sie uns"
+  },
+  "hi": {
+    "title": "महत्वपूर्ण जानकारी",
+    "message": "सिंक केवल संस्करण 1.92 पर ही ठीक से काम कर रहा है",
+    "learn_more_text": "अभी अपडेट करें",
+    "contact_us_text": "हमसे संपर्क करें"
+  },
+  "be": {
+    "title": "Важная інфармацыя",
+    "message": "Сінхранізацыя працуе карэктна толькі ў версіі 1.92",
+    "learn_more_text": "Абнавіць зараз",
+    "contact_us_text": "Звязацца з намі"
+  },
+  "fi": {
+    "title": "Tärkeää tietoa",
+    "message": "Synkronointi toimii oikein vain versiossa 1.92",
+    "learn_more_text": "Päivitä nyt",
+    "contact_us_text": "Ota yhteyttä"
+  },
+  "ru": {
+    "title": "Важная информация",
+    "message": "Синхронизация работает корректно только в версии 1.92",
+    "learn_more_text": "Обновить сейчас",
+    "contact_us_text": "Связаться с нами"
+  },
+  "pt": {
+    "title": "Informação Importante",
+    "message": "Sincronização funcionando corretamente apenas na versão 1.92",
+    "learn_more_text": "Atualizar agora",
+    "contact_us_text": "Fale conosco"
+  },
+  "bg": {
+    "title": "Важна информация",
+    "message": "Синхронизирането работи правилно само във версия 1.92",
+    "learn_more_text": "Актуализирайте сега",
+    "contact_us_text": "Свържете се с нас"
+  },
+  "fil": {
+    "title": "Mahalagang Impormasyon",
+    "message": "Maayos Lang na Gumagana ang Sync sa Bersyon 1.92",
+    "learn_more_text": "I-update Ngayon",
+    "contact_us_text": "Makipag-ugnayan sa amin"
+  },
+  "lt": {
+    "title": "Svarbi informacija",
+    "message": "Sinchronizavimas tinkamai veikia tik 1.92 versijoje",
+    "learn_more_text": "Atnaujinti dabar",
+    "contact_us_text": "Susisiekite su mumis"
+  },
+  "hr": {
+    "title": "Važne informacije",
+    "message": "Sinkronizacija ispravno radi samo na verziji 1.92",
+    "learn_more_text": "Ažuriraj sada",
+    "contact_us_text": "Kontaktirajte nas"
+  },
+  "fr": {
+    "title": "Information importante",
+    "message": "La synchronisation fonctionne correctement uniquement sur la version 1.92",
+    "learn_more_text": "Mettre à jour maintenant",
+    "contact_us_text": "Contactez-nous"
+  },
+  "hu": {
+    "title": "Fontos információ",
+    "message": "A szinkronizálás csak az 1.92-es verzión működik megfelelően",
+    "learn_more_text": "Frissítés most",
+    "contact_us_text": "Kapcsolatfelvétel"
+  },
+  "uk": {
+    "title": "Важлива інформація",
+    "message": "Синхронізація працює коректно лише у версії 1.92",
+    "learn_more_text": "Оновити зараз",
+    "contact_us_text": "Зв'язатися з нами"
+  },
+  "sk": {
+    "title": "Dôležité informácie",
+    "message": "Synchronizácia funguje správne iba vo verzii 1.92",
+    "learn_more_text": "Aktualizovať teraz",
+    "contact_us_text": "Kontaktujte nás"
+  },
+  "sl": {
+    "title": "Pomembne informacije",
+    "message": "Sinhronizacija pravilno deluje samo v različici 1.92",
+    "learn_more_text": "Posodobi zdaj",
+    "contact_us_text": "Kontaktirajte nas"
+  },
+  "ca": {
+    "title": "Informació important",
+    "message": "La sincronització només funciona correctament a la versió 1.92",
+    "learn_more_text": "Actualitza ara",
+    "contact_us_text": "Contacta'ns"
+  },
+  "mk": {
+    "title": "Важна информација",
+    "message": "Синхронизацијата работи правилно само на верзија 1.92",
+    "learn_more_text": "Ажурирај сега",
+    "contact_us_text": "Контактирајте нè"
+  },
+  "sq": {
+    "title": "Informacion i rëndësishëm",
+    "message": "Sinkronizimi funksionon siç duhet vetëm në versionin 1.92",
+    "learn_more_text": "Përditëso tani",
+    "contact_us_text": "Na kontaktoni"
+  },
+  "ml": {
+    "title": "പ്രധാന വിവരം",
+    "message": "പതിപ്പ് 1.92-ൽ മാത്രമേ സിങ്ക് ശരിയായി പ്രവർത്തിക്കൂ",
+    "learn_more_text": "ഇപ്പോൾ അപ്‌ഡേറ്റ് ചെയ്യുക",
+    "contact_us_text": "ഞങ്ങളെ ബന്ധപ്പെടുക"
+  },
+  "sr": {
+    "title": "Важне информације",
+    "message": "Синхронизација исправно ради само на верзији 1.92",
+    "learn_more_text": "Ажурирај сада",
+    "contact_us_text": "Контактирајте нас"
+  },
+  "sv": {
+    "title": "Viktig information",
+    "message": "Synkronisering fungerar endast korrekt i version 1.92",
+    "learn_more_text": "Uppdatera nu",
+    "contact_us_text": "Kontakta oss"
+  },
+  "ko": {
+    "title": "중요 정보",
+    "message": "동기화는 버전 1.92에서만 정상 작동합니다",
+    "learn_more_text": "지금 업데이트",
+    "contact_us_text": "문의하기"
+  },
+  "af": {
+    "title": "Belangrike Inligting",
+    "message": "Sinkronisering werk slegs behoorlik op weergawe 1.92",
+    "learn_more_text": "Dateer nou op",
+    "contact_us_text": "Kontak ons"
+  },
+  "in": {
+    "title": "Informasi Penting",
+    "message": "Sinkronisasi Hanya Berfungsi dengan Baik di Versi 1.92",
+    "learn_more_text": "Perbarui Sekarang",
+    "contact_us_text": "Hubungi kami"
+  },
+  "ms": {
+    "title": "Maklumat Penting",
+    "message": "Penyegerakan Berfungsi Dengan Betul Pada Versi 1.92 Sahaja",
+    "learn_more_text": "Kemas Kini Sekarang",
+    "contact_us_text": "Hubungi kami"
+  },
+  "el": {
+    "title": "Σημαντικές πληροφορίες",
+    "message": "Ο συγχρονισμός λειτουργεί σωστά μόνο στην έκδοση 1.92",
+    "learn_more_text": "Ενημέρωση τώρα",
+    "contact_us_text": "Επικοινωνήστε μαζί μας"
+  },
+  "it": {
+    "title": "Informazioni importanti",
+    "message": "La sincronizzazione funziona correttamente solo nella versione 1.92",
+    "learn_more_text": "Aggiorna ora",
+    "contact_us_text": "Contattaci"
+  },
+  "es": {
+    "title": "Información importante",
+    "message": "La sincronización funciona correctamente solo en la versión 1.92",
+    "learn_more_text": "Actualizar ahora",
+    "contact_us_text": "Contáctanos"
+  },
+  "et": {
+    "title": "Oluline teave",
+    "message": "Sünkroonimine töötab korralikult ainult versioonis 1.92",
+    "learn_more_text": "Värskenda kohe",
+    "contact_us_text": "Võta meiega ühendust"
+  },
+  "cs": {
+    "title": "Důležité informace",
+    "message": "Synchronizace funguje správně pouze ve verzi 1.92",
+    "learn_more_text": "Aktualizovat nyní",
+    "contact_us_text": "Kontaktujte nás"
+  },
+  "eu": {
+    "title": "Informazio garrantzitsua",
+    "message": "Sinkronizazioak 1.92 bertsioan soilik funtzionatzen du behar bezala",
+    "learn_more_text": "Eguneratu orain",
+    "contact_us_text": "Jarri gurekin harremanetan"
+  },
+  "ar": {
+    "title": "معلومات هامة",
+    "message": "تعمل المزامنة بشكل صحيح على الإصدار 1.92 فقط",
+    "learn_more_text": "التحديث الآن",
+    "contact_us_text": "اتصل بنا"
+  },
+  "vi": {
+    "title": "Thông tin quan trọng",
+    "message": "Đồng bộ hóa chỉ hoạt động bình thường trên Phiên bản 1.92",
+    "learn_more_text": "Cập nhật ngay",
+    "contact_us_text": "Liên hệ với chúng tôi"
+  },
+  "th": {
+    "title": "ข้อมูลสำคัญ",
+    "message": "การซิงค์ทำงานได้อย่างถูกต้องในเวอร์ชัน 1.92 เท่านั้น",
+    "learn_more_text": "อัปเดตตอนนี้",
+    "contact_us_text": "ติดต่อเรา"
+  },
+  "ja": {
+    "title": "重要なお知らせ",
+    "message": "同期はバージョン1.92でのみ正常に動作します",
+    "learn_more_text": "今すぐ更新",
+    "contact_us_text": "お問い合わせ"
+  },
+  "az": {
+    "title": "Vacib Məlumat",
+    "message": "Sinxronizasiya yalnız 1.92 versiyasında düzgün işləyir",
+    "learn_more_text": "İndi yeniləyin",
+    "contact_us_text": "Bizimlə əlaqə saxlayın"
+  },
+  "fa": {
+    "title": "اطلاعات مهم",
+    "message": "همگام‌سازی فقط در نسخه 1.92 به درستی کار می‌کند",
+    "learn_more_text": "اکنون به‌روزرسانی کنید",
+    "contact_us_text": "تماس با ما"
+  },
+  "pl": {
+    "title": "Ważna informacja",
+    "message": "Synchronizacja działa poprawnie tylko w wersji 1.92",
+    "learn_more_text": "Zaktualizuj teraz",
+    "contact_us_text": "Skontaktuj się z nami"
+  },
+  "da": {
+    "title": "Vigtig information",
+    "message": "Synkronisering fungerer kun korrekt i version 1.92",
+    "learn_more_text": "Opdater nu",
+    "contact_us_text": "Kontakt os"
+  },
+  "ro": {
+    "title": "Informații importante",
+    "message": "Sincronizarea funcționează corect doar în versiunea 1.92",
+    "learn_more_text": "Actualizează acum",
+    "contact_us_text": "Contactează-ne"
+  },
+  "nl": {
+    "title": "Belangrijke informatie",
+    "message": "Synchronisatie werkt alleen goed op versie 1.92",
+    "learn_more_text": "Nu bijwerken",
+    "contact_us_text": "Neem contact op"
+  },
+  "tr": {
+    "title": "Önemli Bilgi",
+    "message": "Senkronizasyon Yalnızca Sürüm 1.92'de Düzgün Çalışıyor",
+    "learn_more_text": "Şimdi Güncelle",
+    "contact_us_text": "Bize ulaşın"
+  }
+}
       }
     },
     {
