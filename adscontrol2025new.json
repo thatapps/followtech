@@ -142,7 +142,7 @@
     "show_sync_followers": true,
 
      // Controls visibility of "Sync Interactions (Likes & Comments)" in the Sync popup menu
-    "show_sync_interaction": false,
+    "show_sync_interaction": true,
 
     // Controls visibility of "Sync All (Recommended)" in the Sync popup menu
     "show_sync_all": false,
