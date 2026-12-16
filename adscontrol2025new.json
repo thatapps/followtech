@@ -167,7 +167,7 @@
     "show_engagement_rate_score": true,
 
     // Controls visibility of the "Highlights" quick action button on the main dashboard
-    "show_highlights": false,
+    "show_highlights": true,
 
     // Controls visibility of the "Stories" quick action chip button (@+id/stories_search) on Main View
     "show_watch_stories": true,
