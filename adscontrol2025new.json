@@ -100,7 +100,7 @@
         "show_admob_native_ad": true,
         "show_custom_native_ad": false,
         "show_admob_banner": false
-      }
+      },
       "zip": {
        "show_admob_native_ad": false,
         "show_admob_collapsible_banner": true,
