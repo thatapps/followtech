@@ -1,0 +1,16 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "messages": {
+    "en": [
+      "<b>What's new</b>",
+      "Improved performance",
+      "Fixed bugs"
+    ],
+    "es": [
+      "<b>Novedades</b>",
+      "Mejoras de rendimiento",
+      "Corrección de errores"
+    ]
+  }
+}
