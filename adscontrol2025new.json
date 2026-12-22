@@ -138,6 +138,9 @@
   "follower_check_interval_hours": 8, // Runs the worker every 8 hours (allowed range: 1–168)
 
 
+   
+
+
     // Controls how many days after first install before showing the rating dialog on backpress.
     // Default is 2 days. Set to 0 to show immediately on Day 1.
     "rate_dialog_delay_days": 3,
