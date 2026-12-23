@@ -101,6 +101,20 @@
         "show_custom_native_ad": false,
         "show_admob_banner": false
       },
+         "search": {
+        "show_bottom_ad": true,
+        "show_admob_collapsible_banner": false,
+        "show_admob_banner": false,
+        "show_admob_native_ad": true,
+        "show_custom_native_ad": false
+      },
+      "profile_overview": {
+        "show_bottom_ad": true,
+        "show_admob_collapsible_banner": false,
+        "show_admob_banner": false,
+        "show_admob_native_ad": true,
+        "show_custom_native_ad": false
+      },
       "zip": {
        "show_admob_native_ad": false,
         "show_admob_collapsible_banner": true,
@@ -136,6 +150,10 @@
 
     "enable_follower_notifications": false, // Enables the background follower check and its reminder notifications
   "follower_check_interval_hours": 8, // Runs the worker every 8 hours (allowed range: 1–168)
+
+
+     "enable_graphql_follower_notifications": true,
+      "graphql_follower_check_interval_hours": 8,
 
 
    
