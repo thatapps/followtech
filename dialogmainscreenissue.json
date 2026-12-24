@@ -2,253 +2,253 @@
 "login_issue": {
   "use_default": false,
   "translations": {
-    "en": {
+   "en": {
     "title": "Couldn't finish logging in with Instagram",
-    "subtitle": "Head over to Instagram and sign in there first using this browser. Once you've cleared any security checks, come back and try again!"
+    "subtitle": "Head over to Instagram and sign in there first using any browser app. Once you've cleared any security checks, come back and try again!"
   },
   "hi": {
     "title": "Instagram से लॉग इन पूरा नहीं हो सका",
-    "subtitle": "पहले इस ब्राउज़र का उपयोग करके Instagram पर जाएं और वहां साइन इन करें। किसी भी सुरक्षा जांच को पूरा करने के बाद, वापस आएं और फिर से प्रयास करें!"
+    "subtitle": "पहले किसी भी ब्राउज़र ऐप का उपयोग करके Instagram पर जाएं और वहां साइन इन करें। किसी भी सुरक्षा जांच को पूरा करने के बाद, वापस आएं और फिर से प्रयास करें!"
   },
   "es": {
     "title": "No se pudo completar el inicio de sesión con Instagram",
-    "subtitle": "Ve a Instagram e inicia sesión allí primero usando este navegador. Una vez que hayas completado las comprobaciones de seguridad, vuelve e inténtalo de nuevo."
+    "subtitle": "Ve a Instagram e inicia sesión allí primero usando cualquier aplicación de navegador. Una vez que hayas completado las comprobaciones de seguridad, vuelve e inténtalo de nuevo."
   },
   "es-419": {
     "title": "No se pudo completar el inicio de sesión con Instagram",
-    "subtitle": "Ve a Instagram e inicia sesión allí primero desde este navegador. Una vez que hayas completado las verificaciones de seguridad, regresa e inténtalo de nuevo."
+    "subtitle": "Ve a Instagram e inicia sesión allí primero usando cualquier aplicación de navegador. Una vez que hayas completado las verificaciones de seguridad, regresa e inténtalo de nuevo."
   },
   "pt-BR": {
     "title": "Não foi possível concluir o login com o Instagram",
-    "subtitle": "Acesse o Instagram e faça login lá primeiro usando este navegador. Depois de concluir as verificações de segurança, volte aqui e tente novamente!"
+    "subtitle": "Acesse o Instagram e faça login lá primeiro usando qualquer aplicativo de navegador. Depois de concluir as verificações de segurança, volte aqui e tente novamente!"
   },
   "pt-PT": {
     "title": "Não foi possível concluir o início de sessão com o Instagram",
-    "subtitle": "Acede ao Instagram e inicia sessão lá primeiro através deste navegador. Depois de concluíres as verificações de segurança, volta cá e tenta novamente!"
+    "subtitle": "Acede ao Instagram e inicia sessão lá primeiro através de qualquer aplicação de navegador. Depois de concluíres as verificações de segurança, volta cá e tenta novamente!"
   },
   "fr": {
     "title": "Impossible de terminer la connexion avec Instagram",
-    "subtitle": "Rendez-vous d'abord sur Instagram et connectez-vous à l'aide de ce navigateur. Une fois les contrôles de sécurité effectués, revenez ici et réessayez !"
+    "subtitle": "Rendez-vous d'abord sur Instagram et connectez-vous à l'aide de n'importe quelle application de navigateur. Une fois les contrôles de sécurité effectués, revenez ici et réessayez !"
   },
   "fr-CA": {
     "title": "Impossible de terminer la connexion avec Instagram",
-    "subtitle": "Allez d'abord sur Instagram et connectez-vous à partir de ce navigateur. Une fois les vérifications de sécurité terminées, revenez ici et réessayez !"
+    "subtitle": "Allez d'abord sur Instagram et connectez-vous à partir de n'importe quelle application de navigateur. Une fois les vérifications de sécurité terminées, revenez ici et réessayez !"
   },
   "de": {
     "title": "Anmeldung mit Instagram konnte nicht abgeschlossen werden",
-    "subtitle": "Gehe zuerst über diesen Browser zu Instagram und melde dich dort an. Sobald du alle Sicherheitsüberprüfungen abgeschlossen hast, komm zurück und versuche es erneut!"
+    "subtitle": "Gehe zuerst über eine beliebige Browser-App zu Instagram und melde dich dort an. Sobald du alle Sicherheitsüberprüfungen abgeschlossen hast, komm zurück und versuche es erneut!"
   },
   "ar": {
     "title": "تعذر إكمال تسجيل الدخول باستخدام Instagram",
-    "subtitle": "انتقل إلى Instagram وسجّل الدخول هناك أولاً باستخدام هذا المتصفح. بمجرد اجتياز أي فحوصات أمنية، عد إلى هنا وحاول مرة أخرى!"
+    "subtitle": "انتقل إلى Instagram وسجّل الدخول هناك أولاً باستخدام أي تطبيق متصفح. بمجرد اجتياز أي فحوصات أمنية، عد إلى هنا وحاول مرة أخرى!"
   },
   "ja": {
     "title": "Instagramでのログインを完了できませんでした",
-    "subtitle": "まずこのブラウザでInstagramにアクセスし、ログインしてください。セキュリティ確認が完了したら、ここに戻ってもう一度お試しください！"
+    "subtitle": "まず任意のブラウザアプリでInstagramにアクセスし、ログインしてください。セキュリティ確認が完了したら、ここに戻ってもう一度お試しください！"
   },
   "bn": {
     "title": "Instagram দিয়ে লগ ইন সম্পন্ন করা যায়নি",
-    "subtitle": "প্রথমে এই ব্রাউজার ব্যবহার করে Instagram-এ যান এবং সেখানে সাইন ইন করুন। যেকোনো নিরাপত্তা যাচাই সম্পন্ন করার পর, এখানে ফিরে আসুন এবং আবার চেষ্টা করুন!"
+    "subtitle": "প্রথমে যেকোনো ব্রাউজার অ্যাপ ব্যবহার করে Instagram-এ যান এবং সেখানে সাইন ইন করুন। যেকোনো নিরাপত্তা যাচাই সম্পন্ন করার পর, এখানে ফিরে আসুন এবং আবার চেষ্টা করুন!"
   },
   "mr": {
     "title": "Instagram सह लॉग इन पूर्ण होऊ शकले नाही",
-    "subtitle": "प्रथम हा ब्राउझर वापरून Instagram वर जा आणि तिथे साइन इन करा. सर्व सुरक्षा तपासण्या पूर्ण केल्यानंतर, परत या आणि पुन्हा प्रयत्न करा!"
+    "subtitle": "प्रथम कोणतेही ब्राउझर ॲप वापरून Instagram वर जा आणि तिथे साइन इन करा. सर्व सुरक्षा तपासण्या पूर्ण केल्यानंतर, परत या आणि पुन्हा प्रयत्न करा!"
   },
   "te": {
     "title": "Instagram తో లాగిన్ పూర్తి చేయలేకపోయాము",
-    "subtitle": "ముందుగా ఈ బ్రౌజర్‌ని ఉపయోగించి Instagram కి వెళ్లి అక్కడ సైన్ ఇన్ చేయండి. ఏవైనా భద్రతా తనిఖీలను పూర్తి చేసిన తర్వాత, ఇక్కడికి తిరిగి వచ్చి మళ్లీ ప్రయత్నించండి!"
+    "subtitle": "ముందుగా ఏదైనా బ్రౌజర్ యాప్‌ని ఉపయోగించి Instagram కి వెళ్లి అక్కడ సైన్ ఇన్ చేయండి. ఏవైనా భద్రతా తనిఖీలను పూర్తి చేసిన తర్వాత, ఇక్కడికి తిరిగి వచ్చి మళ్లీ ప్రయత్నించండి!"
   },
   "ta": {
     "title": "Instagram மூலம் உள்நுழைவதை முடிக்க முடியவில்லை",
-    "subtitle": "முதலில் இந்த உலாவியைப் பயன்படுத்தி Instagram-க்குச் சென்று அங்கே உள்நுழையவும். பாதுகாப்புச் சரிபார்ப்புகளை முடித்ததும், இங்கே திரும்பி வந்து மீண்டும் முயற்சிக்கவும்!"
+    "subtitle": "முதலில் ஏதேனும் ஒரு உலாவி செயலியைப் பயன்படுத்தி Instagram-க்குச் சென்று அங்கே உள்நுழையவும். பாதுகாப்புச் சரிபார்ப்புகளை முடித்ததும், இங்கே திரும்பி வந்து மீண்டும் முயற்சிக்கவும்!"
   },
   "gu": {
     "title": "Instagram વડે લૉગ ઇન પૂર્ણ થઈ શક્યું નથી",
-    "subtitle": "પહેલા આ બ્રાઉઝરનો ઉપયોગ કરીને Instagram પર જાઓ અને ત્યાં સાઇન ઇન કરો. કોઈપણ સુરક્ષા તપાસ પૂર્ણ કર્યા પછી, અહીં પાછા આવો અને ફરી પ્રયાસ કરો!"
+    "subtitle": "પહેલા કોઈપણ બ્રાઉઝર ઍપનો ઉપયોગ કરીને Instagram પર જાઓ અને ત્યાં સાઇન ઇન કરો. કોઈપણ સુરક્ષા તપાસ પૂર્ણ કર્યા પછી, અહીં પાછા આવો અને ફરી પ્રયાસ કરો!"
   },
   "kn": {
     "title": "Instagram ಮೂಲಕ ಲಾಗಿನ್ ಪೂರ್ಣಗೊಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ",
-    "subtitle": "ಮೊದಲು ಈ ಬ್ರೌಸರ್ ಬಳಸಿ Instagram ಗೆ ಹೋಗಿ ಅಲ್ಲಿ ಸೈನ್ ಇನ್ ಮಾಡಿ. ಯಾವುದೇ ಭದ್ರತಾ ಪರಿಶೀಲನೆಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದ ನಂತರ, ಇಲ್ಲಿಗೆ ಹಿಂತಿರುಗಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ!"
+    "subtitle": "ಮೊದಲು ಯಾವುದೇ ಬ್ರೌಸರ್ ಆ್ಯಪ್ ಬಳಸಿ Instagram ಗೆ ಹೋಗಿ ಅಲ್ಲಿ ಸೈನ್ ಇನ್ ಮಾಡಿ. ಯಾವುದೇ ಭದ್ರತಾ ಪರಿಶೀಲನೆಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದ ನಂತರ, ಇಲ್ಲಿಗೆ ಹಿಂತಿರುಗಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ!"
   },
   "ml": {
     "title": "Instagram ഉപയോഗിച്ച് ലോഗിൻ പൂർത്തിയാക്കാൻ കഴിഞ്ഞില്ല",
-    "subtitle": "ആദ്യം ഈ ബ്രൗസർ ഉപയോഗിച്ച് Instagram-ലേക്ക് പോയി അവിടെ സൈൻ ഇൻ ചെയ്യുക. സുരക്ഷാ പരിശോധനകൾ പൂർത്തിയാക്കിയ ശേഷം, ഇവിടെ തിരിച്ചെത്തി വീണ്ടും ശ്രമിക്കുക!"
+    "subtitle": "ആദ്യം ഏതെങ്കിലും ബ്രൗസർ ആപ്പ് ഉപയോഗിച്ച് Instagram-ലേക്ക് പോയി അവിടെ സൈൻ ഇൻ ചെയ്യുക. സുരക്ഷാ പരിശോധനകൾ പൂർത്തിയാക്കിയ ശേഷം, ഇവിടെ തിരിച്ചെത്തി വീണ്ടും ശ്രമിക്കുക!"
   },
   "pa": {
     "title": "Instagram ਨਾਲ ਲੌਗ ਇਨ ਪੂਰਾ ਨਹੀਂ ਹੋ ਸਕਿਆ",
-    "subtitle": "ਪਹਿਲਾਂ ਇਸ ਬ੍ਰਾਊਜ਼ਰ ਦੀ ਵਰਤੋਂ ਕਰਕੇ Instagram 'ਤੇ ਜਾਓ ਅਤੇ ਉੱਥੇ ਸਾਈਨ ਇਨ ਕਰੋ। ਕਿਸੇ ਵੀ ਸੁਰੱਖਿਆ ਜਾਂਚ ਨੂੰ ਪੂਰਾ ਕਰਨ ਤੋਂ ਬਾਅਦ, ਇੱਥੇ ਵਾਪਸ ਆਓ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ!"
+    "subtitle": "ਪਹਿਲਾਂ ਕਿਸੇ ਵੀ ਬ੍ਰਾਊਜ਼ਰ ਐਪ ਦੀ ਵਰਤੋਂ ਕਰਕੇ Instagram 'ਤੇ ਜਾਓ ਅਤੇ ਉੱਥੇ ਸਾਈਨ ਇਨ ਕਰੋ। ਕਿਸੇ ਵੀ ਸੁਰੱਖਿਆ ਜਾਂਚ ਨੂੰ ਪੂਰਾ ਕਰਨ ਤੋਂ ਬਾਅਦ, ਇੱਥੇ ਵਾਪਸ ਆਓ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ!"
   },
   "ur": {
     "title": "Instagram کے ساتھ لاگ ان مکمل نہیں ہو سکا",
-    "subtitle": "پہلے اس براؤزر کا استعمال کرتے ہوئے Instagram پر جائیں اور وہاں سائن ان کریں۔ کسی بھی سیکیورٹی چیک کو مکمل کرنے کے بعد، یہاں واپس آئیں اور دوبارہ کوشش کریں!"
+    "subtitle": "پہلے کسی بھی براؤزر ایپ کا استعمال کرتے ہوئے Instagram پر جائیں اور وہاں سائن ان کریں۔ کسی بھی سیکیورٹی چیک کو مکمل کرنے کے بعد، یہاں واپس آئیں اور دوبارہ کوشش کریں!"
   },
   "ne": {
     "title": "Instagram मार्फत लगइन पूरा हुन सकेन",
-    "subtitle": "पहिले यो ब्राउजर प्रयोग गरेर Instagram मा जानुहोस् र त्यहाँ साइन इन गर्नुहोस्। कुनै पनि सुरक्षा जाँचहरू पूरा गरिसकेपछि, यहाँ फर्कनुहोस् र फेरि प्रयास गर्नुहोस्!"
+    "subtitle": "पहिले कुनै पनि ब्राउजर एप प्रयोग गरेर Instagram मा जानुहोस् र त्यहाँ साइन इन गर्नुहोस्। कुनै पनि सुरक्षा जाँचहरू पूरा गरिसकेपछि, यहाँ फर्कनुहोस् र फेरि प्रयास गर्नुहोस्!"
   },
   "si": {
     "title": "Instagram සමඟ පුරනය වීම සම්පූර්ණ කිරීමට නොහැකි විය",
-    "subtitle": "පළමුව මෙම බ්‍රව්සරය භාවිතයෙන් Instagram වෙත ගොස් එහි පුරනය වන්න. ඕනෑම ආරක්ෂක පරීක්ෂාවක් සම්පූර්ණ කළ පසු, නැවත මෙහි පැමිණ නැවත උත්සාහ කරන්න!"
+    "subtitle": "පළමුව ඕනෑම බ්‍රව්සර් යෙදුමක් භාවිතයෙන් Instagram වෙත ගොස් එහි පුරනය වන්න. ඕනෑම ආරක්ෂක පරීක්ෂාවක් සම්පූර්ණ කළ පසු, නැවත මෙහි පැමිණ නැවත උත්සාහ කරන්න!"
   },
   "ko": {
     "title": "Instagram 로그인을 완료하지 못했습니다",
-    "subtitle": "먼저 이 브라우저를 사용해 Instagram으로 이동하여 로그인하세요. 보안 확인을 모두 마친 후 여기로 돌아와 다시 시도해 주세요!"
+    "subtitle": "먼저 아무 브라우저 앱이나 사용해 Instagram으로 이동하여 로그인하세요. 보안 확인을 모두 마친 후 여기로 돌아와 다시 시도해 주세요!"
   },
   "zh-CN": {
     "title": "无法完成 Instagram 登录",
-    "subtitle": "请先使用此浏览器前往 Instagram 并登录。完成所有安全验证后，返回此处重试！"
+    "subtitle": "请先使用任意浏览器应用前往 Instagram 并登录。完成所有安全验证后，返回此处重试！"
   },
   "zh-TW": {
     "title": "無法完成 Instagram 登入",
-    "subtitle": "請先使用此瀏覽器前往 Instagram 並登入。完成所有安全驗證後，返回此處再試一次！"
+    "subtitle": "請先使用任何瀏覽器應用程式前往 Instagram 並登入。完成所有安全驗證後，返回此處再試一次！"
   },
   "id": {
     "title": "Tidak dapat menyelesaikan login dengan Instagram",
-    "subtitle": "Buka Instagram dan masuk di sana terlebih dahulu menggunakan browser ini. Setelah menyelesaikan pemeriksaan keamanan apa pun, kembali ke sini dan coba lagi!"
+    "subtitle": "Buka Instagram dan masuk di sana terlebih dahulu menggunakan aplikasi browser apa pun. Setelah menyelesaikan pemeriksaan keamanan apa pun, kembali ke sini dan coba lagi!"
   },
   "ms": {
     "title": "Tidak dapat melengkapkan log masuk dengan Instagram",
-    "subtitle": "Pergi ke Instagram dan log masuk di sana terlebih dahulu menggunakan pelayar ini. Setelah selesai sebarang semakan keselamatan, kembali ke sini dan cuba lagi!"
+    "subtitle": "Pergi ke Instagram dan log masuk di sana terlebih dahulu menggunakan mana-mana aplikasi pelayar. Setelah selesai sebarang semakan keselamatan, kembali ke sini dan cuba lagi!"
   },
   "fil": {
     "title": "Hindi natapos ang pag-log in gamit ang Instagram",
-    "subtitle": "Pumunta muna sa Instagram at mag-sign in doon gamit ang browser na ito. Kapag natapos mo na ang anumang security check, bumalik dito at subukan ulit!"
+    "subtitle": "Pumunta muna sa Instagram at mag-sign in doon gamit ang anumang browser app. Kapag natapos mo na ang anumang security check, bumalik dito at subukan ulit!"
   },
   "vi": {
     "title": "Không thể hoàn tất đăng nhập bằng Instagram",
-    "subtitle": "Trước tiên, hãy truy cập Instagram và đăng nhập tại đó bằng trình duyệt này. Sau khi hoàn tất mọi bước kiểm tra bảo mật, hãy quay lại đây và thử lại!"
+    "subtitle": "Trước tiên, hãy truy cập Instagram và đăng nhập tại đó bằng bất kỳ ứng dụng trình duyệt nào. Sau khi hoàn tất mọi bước kiểm tra bảo mật, hãy quay lại đây và thử lại!"
   },
   "th": {
     "title": "ไม่สามารถเข้าสู่ระบบด้วย Instagram ให้เสร็จสมบูรณ์ได้",
-    "subtitle": "ไปที่ Instagram และลงชื่อเข้าใช้ที่นั่นก่อนโดยใช้เบราว์เซอร์นี้ เมื่อผ่านการตรวจสอบความปลอดภัยเรียบร้อยแล้ว ให้กลับมาที่นี่แล้วลองอีกครั้ง!"
+    "subtitle": "ไปที่ Instagram และลงชื่อเข้าใช้ที่นั่นก่อนโดยใช้แอปเบราว์เซอร์ใดก็ได้ เมื่อผ่านการตรวจสอบความปลอดภัยเรียบร้อยแล้ว ให้กลับมาที่นี่แล้วลองอีกครั้ง!"
   },
   "my": {
     "title": "Instagram ဖြင့် အကောင့်ဝင်ခြင်း မပြီးမြောက်ပါ",
-    "subtitle": "ဤဘရောက်ဇာကို အသုံးပြု၍ Instagram သို့ ဦးစွာသွားရောက်ပြီး အကောင့်ဝင်ပါ။ လုံခြုံရေးစစ်ဆေးမှုများ ပြီးဆုံးပါက ဤနေရာသို့ ပြန်လာပြီး ထပ်မံကြိုးစားကြည့်ပါ။"
+    "subtitle": "မည်သည့်ဘရောက်ဇာအက်ပ်ကိုမဆို အသုံးပြု၍ Instagram သို့ ဦးစွာသွားရောက်ပြီး အကောင့်ဝင်ပါ။ လုံခြုံရေးစစ်ဆေးမှုများ ပြီးဆုံးပါက ဤနေရာသို့ ပြန်လာပြီး ထပ်မံကြိုးစားကြည့်ပါ။"
   },
   "km": {
     "title": "មិនអាចបញ្ចប់ការចូលគណនីជាមួយ Instagram បានទេ",
-    "subtitle": "សូមចូលទៅកាន់ Instagram ហើយចូលគណនីនៅទីនោះជាមុនសិនដោយប្រើកម្មវិធីរុករកតាមអ៊ីនធឺណិតនេះ។ នៅពេលអ្នកបានបញ្ចប់ការត្រួតពិនិត្យសុវត្ថិភាពរួចរាល់ សូមត្រឡប់មកទីនេះវិញ ហើយព្យាយាមម្តងទៀត!"
+    "subtitle": "សូមចូលទៅកាន់ Instagram ហើយចូលគណនីនៅទីនោះជាមុនសិនដោយប្រើកម្មវិធីរុករកតាមអ៊ីនធឺណិតណាមួយ។ នៅពេលអ្នកបានបញ្ចប់ការត្រួតពិនិត្យសុវត្ថិភាពរួចរាល់ សូមត្រឡប់មកទីនេះវិញ ហើយព្យាយាមម្តងទៀត!"
   },
   "kk": {
     "title": "Instagram арқылы кіруді аяқтау мүмкін болмады",
-    "subtitle": "Алдымен осы браузер арқылы Instagram-ға өтіп, сонда кіріңіз. Барлық қауіпсіздік тексерулерінен өткеннен кейін осында оралып, әрекетті қайталаңыз!"
+    "subtitle": "Алдымен кез келген браузер қолданбасы арқылы Instagram-ға өтіп, сонда кіріңіз. Барлық қауіпсіздік тексерулерінен өткеннен кейін осында оралып, әрекетті қайталаңыз!"
   },
   "it": {
     "title": "Impossibile completare l'accesso con Instagram",
-    "subtitle": "Vai prima su Instagram e accedi lì utilizzando questo browser. Dopo aver completato eventuali controlli di sicurezza, torna qui e riprova!"
+    "subtitle": "Vai prima su Instagram e accedi lì utilizzando qualsiasi app browser. Dopo aver completato eventuali controlli di sicurezza, torna qui e riprova!"
   },
   "ru": {
     "title": "Не удалось завершить вход через Instagram",
-    "subtitle": "Сначала перейдите в Instagram и войдите там, используя этот браузер. Пройдя все проверки безопасности, вернитесь сюда и повторите попытку!"
+    "subtitle": "Сначала перейдите в Instagram и войдите там, используя любое приложение браузера. Пройдя все проверки безопасности, вернитесь сюда и повторите попытку!"
   },
   "uk": {
     "title": "Не вдалося завершити вхід через Instagram",
-    "subtitle": "Спочатку перейдіть в Instagram і увійдіть там за допомогою цього браузера. Пройшовши всі перевірки безпеки, поверніться сюди та спробуйте ще раз!"
+    "subtitle": "Спочатку перейдіть в Instagram і увійдіть там за допомогою будь-якого додатка браузера. Пройшовши всі перевірки безпеки, поверніться сюди та спробуйте ще раз!"
   },
   "tr": {
     "title": "Instagram ile giriş tamamlanamadı",
-    "subtitle": "Önce bu tarayıcıyı kullanarak Instagram'a gidin ve orada oturum açın. Güvenlik kontrollerini tamamladıktan sonra buraya dönüp tekrar deneyin!"
+    "subtitle": "Önce herhangi bir tarayıcı uygulamasını kullanarak Instagram'a gidin ve orada oturum açın. Güvenlik kontrollerini tamamladıktan sonra buraya dönüp tekrar deneyin!"
   },
   "pl": {
     "title": "Nie udało się dokończyć logowania przez Instagram",
-    "subtitle": "Najpierw przejdź na Instagram i zaloguj się tam w tej przeglądarce. Po przejściu ewentualnych kontroli bezpieczeństwa wróć tutaj i spróbuj ponownie!"
+    "subtitle": "Najpierw przejdź na Instagram i zaloguj się tam w dowolnej aplikacji przeglądarki. Po przejściu ewentualnych kontroli bezpieczeństwa wróć tutaj i spróbuj ponownie!"
   },
   "nl": {
     "title": "Inloggen met Instagram kon niet worden voltooid",
-    "subtitle": "Ga eerst naar Instagram en log daar in met deze browser. Zodra je eventuele beveiligingscontroles hebt voltooid, kom je hier terug en probeer je het opnieuw!"
+    "subtitle": "Ga eerst naar Instagram en log daar in met een willekeurige browser-app. Zodra je eventuele beveiligingscontroles hebt voltooid, kom je hier terug en probeer je het opnieuw!"
   },
   "sv": {
     "title": "Det gick inte att slutföra inloggningen med Instagram",
-    "subtitle": "Gå till Instagram och logga in där först med den här webbläsaren. När du har slutfört eventuella säkerhetskontroller kommer du tillbaka hit och försöker igen!"
+    "subtitle": "Gå till Instagram och logga in där först med valfri webbläsarapp. När du har slutfört eventuella säkerhetskontroller kommer du tillbaka hit och försöker igen!"
   },
   "da": {
     "title": "Kunne ikke fuldføre login med Instagram",
-    "subtitle": "Gå til Instagram, og log ind der først med denne browser. Når du har gennemført eventuelle sikkerhedstjek, skal du vende tilbage hertil og prøve igen!"
+    "subtitle": "Gå til Instagram, og log ind der først med en hvilken som helst browserapp. Når du har gennemført eventuelle sikkerhedstjek, skal du vende tilbage hertil og prøve igen!"
   },
   "no": {
     "title": "Kunne ikke fullføre innloggingen med Instagram",
-    "subtitle": "Gå til Instagram og logg inn der først med denne nettleseren. Når du har fullført eventuelle sikkerhetskontroller, kommer du tilbake hit og prøver på nytt!"
+    "subtitle": "Gå til Instagram og logg inn der først med en hvilken som helst nettleserapp. Når du har fullført eventuelle sikkerhetskontroller, kommer du tilbake hit og prøver på nytt!"
   },
   "fi": {
     "title": "Kirjautumista Instagramilla ei voitu suorittaa loppuun",
-    "subtitle": "Siirry ensin Instagramiin ja kirjaudu siellä sisään tällä selaimella. Kun olet suorittanut mahdolliset turvatarkastukset, palaa tänne ja yritä uudelleen!"
+    "subtitle": "Siirry ensin Instagramiin ja kirjaudu siellä sisään millä tahansa selainsovelluksella. Kun olet suorittanut mahdolliset turvatarkastukset, palaa tänne ja yritä uudelleen!"
   },
   "cs": {
     "title": "Přihlášení přes Instagram se nepodařilo dokončit",
-    "subtitle": "Nejprve přejděte na Instagram a přihlaste se tam v tomto prohlížeči. Po dokončení případných bezpečnostních kontrol se vraťte sem a zkuste to znovu!"
+    "subtitle": "Nejprve přejděte na Instagram a přihlaste se tam v jakékoli aplikaci prohlížeče. Po dokončení případných bezpečnostních kontrol se vraťte sem a zkuste to znovu!"
   },
   "ro": {
     "title": "Nu s-a putut finaliza conectarea cu Instagram",
-    "subtitle": "Accesează mai întâi Instagram și conectează-te acolo folosind acest browser. După ce ai finalizat eventualele verificări de securitate, revino aici și încearcă din nou!"
+    "subtitle": "Accesează mai întâi Instagram și conectează-te acolo folosind orice aplicație de browser. După ce ai finalizat eventualele verificări de securitate, revino aici și încearcă din nou!"
   },
   "hu": {
     "title": "Nem sikerült befejezni a bejelentkezést az Instagrammal",
-    "subtitle": "Először lépj az Instagramra, és jelentkezz be ott ezzel a böngészővel. Miután elvégezted az esetleges biztonsági ellenőrzéseket, gyere vissza ide, és próbáld újra!"
+    "subtitle": "Először lépj az Instagramra, és jelentkezz be ott bármelyik böngészőalkalmazással. Miután elvégezted az esetleges biztonsági ellenőrzéseket, gyere vissza ide, és próbáld újra!"
   },
   "el": {
     "title": "Δεν ήταν δυνατή η ολοκλήρωση της σύνδεσης με το Instagram",
-    "subtitle": "Μεταβείτε πρώτα στο Instagram και συνδεθείτε εκεί χρησιμοποιώντας αυτό το πρόγραμμα περιήγησης. Αφού ολοκληρώσετε τυχόν ελέγχους ασφαλείας, επιστρέψτε εδώ και δοκιμάστε ξανά!"
+    "subtitle": "Μεταβείτε πρώτα στο Instagram και συνδεθείτε εκεί χρησιμοποιώντας οποιαδήποτε εφαρμογή προγράμματος περιήγησης. Αφού ολοκληρώσετε τυχόν ελέγχους ασφαλείας, επιστρέψτε εδώ και δοκιμάστε ξανά!"
   },
   "bg": {
     "title": "Влизането с Instagram не можа да завърши",
-    "subtitle": "Първо отворете Instagram и влезте там чрез този браузър. След като преминете всички проверки за сигурност, се върнете тук и опитайте отново!"
+    "subtitle": "Първо отворете Instagram и влезте там чрез което и да е приложение за браузър. След като преминете всички проверки за сигурност, се върнете тук и опитайте отново!"
   },
   "hr": {
     "title": "Prijava putem Instagrama nije dovršena",
-    "subtitle": "Najprije idite na Instagram i prijavite se ondje pomoću ovog preglednika. Nakon što dovršite sve sigurnosne provjere, vratite se ovamo i pokušajte ponovno!"
+    "subtitle": "Najprije idite na Instagram i prijavite se ondje pomoću bilo koje aplikacije preglednika. Nakon što dovršite sve sigurnosne provjere, vratite se ovamo i pokušajte ponovno!"
   },
   "sk": {
     "title": "Prihlásenie cez Instagram sa nepodarilo dokončiť",
-    "subtitle": "Najprv prejdite na Instagram a prihláste sa tam v tomto prehliadači. Po dokončení prípadných bezpečnostných kontrol sa vráťte sem a skúste to znova!"
+    "subtitle": "Najprv prejdite na Instagram a prihláste sa tam v ľubovoľnej aplikácii prehliadača. Po dokončení prípadných bezpečnostných kontrol sa vráťte sem a skúste to znova!"
   },
   "sr": {
     "title": "Пријављивање путем Instagram-а није довршено",
-    "subtitle": "Прво идите на Instagram и пријавите се тамо користећи овај прегледач. Када завршите све безбедносне провере, вратите се овде и покушајте поново!"
+    "subtitle": "Прво идите на Instagram и пријавите се тамо користећи било коју апликацију прегледача. Када завршите све безбедносне провере, вратите се овде и покушајте поново!"
   },
   "ca": {
     "title": "No s'ha pogut completar l'inici de sessió amb Instagram",
-    "subtitle": "Ves primer a Instagram i inicia-hi la sessió amb aquest navegador. Un cop hagis completat les comprovacions de seguretat, torna aquí i torna-ho a provar!"
+    "subtitle": "Ves primer a Instagram i inicia-hi la sessió amb qualsevol aplicació de navegador. Un cop hagis completat les comprovacions de seguretat, torna aquí i torna-ho a provar!"
   },
   "sl": {
     "title": "Prijave z Instagramom ni bilo mogoče dokončati",
-    "subtitle": "Najprej pojdite na Instagram in se tam prijavite s tem brskalnikom. Ko opravite morebitne varnostne preglede, se vrnite sem in poskusite znova!"
+    "subtitle": "Najprej pojdite na Instagram in se tam prijavite s katero koli aplikacijo brskalnika. Ko opravite morebitne varnostne preglede, se vrnite sem in poskusite znova!"
   },
   "lt": {
     "title": "Nepavyko baigti prisijungimo per „Instagram“",
-    "subtitle": "Pirmiausia eikite į „Instagram“ ir prisijunkite ten naudodami šią naršyklę. Atlikę visus saugos patikrinimus, grįžkite čia ir bandykite dar kartą!"
+    "subtitle": "Pirmiausia eikite į „Instagram“ ir prisijunkite ten naudodami bet kurią naršyklės programėlę. Atlikę visus saugos patikrinimus, grįžkite čia ir bandykite dar kartą!"
   },
   "lv": {
     "title": "Nevarēja pabeigt pieteikšanos ar Instagram",
-    "subtitle": "Vispirms dodieties uz Instagram un piesakieties tur, izmantojot šo pārlūkprogrammu. Kad esat veicis visas drošības pārbaudes, atgriezieties šeit un mēģiniet vēlreiz!"
+    "subtitle": "Vispirms dodieties uz Instagram un piesakieties tur, izmantojot jebkuru pārlūkprogrammas lietotni. Kad esat veicis visas drošības pārbaudes, atgriezieties šeit un mēģiniet vēlreiz!"
   },
   "et": {
     "title": "Instagramiga sisselogimist ei õnnestunud lõpule viia",
-    "subtitle": "Minge esmalt Instagrami ja logige seal selle brauseri kaudu sisse. Kui olete turvakontrollid läbinud, tulge siia tagasi ja proovige uuesti!"
+    "subtitle": "Minge esmalt Instagrami ja logige seal sisse mis tahes brauserirakenduse kaudu. Kui olete turvakontrollid läbinud, tulge siia tagasi ja proovige uuesti!"
   },
   "he": {
     "title": "לא ניתן היה להשלים את ההתחברות באמצעות Instagram",
-    "subtitle": "יש לעבור תחילה אל Instagram ולהתחבר שם באמצעות דפדפן זה. לאחר השלמת בדיקות האבטחה, יש לחזור לכאן ולנסות שוב!"
+    "subtitle": "יש לעבור תחילה אל Instagram ולהתחבר שם באמצעות כל אפליקציית דפדפן. לאחר השלמת בדיקות האבטחה, יש לחזור לכאן ולנסות שוב!"
   },
   "fa": {
     "title": "ورود با Instagram کامل نشد",
-    "subtitle": "ابتدا با استفاده از همین مرورگر به Instagram بروید و در آنجا وارد شوید. پس از انجام بررسی‌های امنیتی، به اینجا برگردید و دوباره امتحان کنید!"
+    "subtitle": "ابتدا با استفاده از هر برنامه مرورگری به Instagram بروید و در آنجا وارد شوید. پس از انجام بررسی‌های امنیتی، به اینجا برگردید و دوباره امتحان کنید!"
   },
   "sw": {
     "title": "Haikuweza kukamilisha kuingia ukitumia Instagram",
-    "subtitle": "Nenda kwenye Instagram na uingie huko kwanza ukitumia kivinjari hiki. Ukishakamilisha ukaguzi wowote wa kiusalama, rudi hapa na ujaribu tena!"
+    "subtitle": "Nenda kwenye Instagram na uingie huko kwanza ukitumia programu yoyote ya kivinjari. Ukishakamilisha ukaguzi wowote wa kiusalama, rudi hapa na ujaribu tena!"
   },
   "am": {
     "title": "በInstagram መግባትን ማጠናቀቅ አልተቻለም",
-    "subtitle": "በመጀመሪያ ይህን አሳሽ በመጠቀም ወደ Instagram ይሂዱና እዚያ ይግቡ። ማንኛውንም የደህንነት ፍተሻዎች ካጠናቀቁ በኋላ ወደዚህ ተመልሰው እንደገና ይሞክሩ!"
+    "subtitle": "በመጀመሪያ ማንኛውንም የአሳሽ መተግበሪያ በመጠቀም ወደ Instagram ይሂዱና እዚያ ይግቡ። ማንኛውንም የደህንነት ፍተሻዎች ካጠናቀቁ በኋላ ወደዚህ ተመልሰው እንደገና ይሞክሩ!"
   },
   "af": {
     "title": "Kon nie aanmelding met Instagram voltooi nie",
-    "subtitle": "Gaan eers na Instagram en meld daar aan met hierdie blaaier. Sodra jy enige sekuriteitskontroles voltooi het, kom terug hierheen en probeer weer!"
+    "subtitle": "Gaan eers na Instagram en meld daar aan met enige blaaier-app. Sodra jy enige sekuriteitskontroles voltooi het, kom terug hierheen en probeer weer!"
   },
   "zu": {
     "title": "Ayikwazanga ukuqedela ukungena ngemvume nge-Instagram",
-    "subtitle": "Iya ku-Instagram bese ungena ngemvume lapho kuqala usebenzisa lesi siphequluli. Uma usuqede noma yikuphi ukuhlolwa kokuphepha, buya lapha bese uzama futhi!"
+    "subtitle": "Iya ku-Instagram bese ungena ngemvume lapho kuqala usebenzisa noma yiluphi uhlelo lokusebenza lwesiphequluli. Uma usuqede noma yikuphi ukuhlolwa kokuphepha, buya lapha bese uzama futhi!"
   }
   }
 }
