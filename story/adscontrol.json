@@ -8,6 +8,7 @@
      "interstitial_enabled_main": true,
      "interstitial_download_interval": 3,
       "app_open_enabled_main": false,
+      "app_open_launch_interval": 3,
       "recentprofileInterstitialAd": true,
        "banner_ad_unit_id": "ca-app-pub-6264397123968867/5310860678",
         "native_ad_unit_id": "ca-app-pub-6264397123968867/4137433702",
