@@ -1,5 +1,7 @@
 {
 
+ "rating_download_limit": 10,
+
  // Main
     "banner_enabled_main": false,
     "native_enabled_main": true,
