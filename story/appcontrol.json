@@ -6,5 +6,10 @@
   "rating_reshow_days": 1,
 
   "how_to_use_enabled": true,
-  "how_to_use_first_launch_only": true
+  "how_to_use_first_launch_only": true,
+
+
+  "download_retry_per_server": 3,
+  "download_timeout_seconds": 60,
+  "download_failure_feedback_enabled": true
 }
