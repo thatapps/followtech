@@ -1,11 +1,5 @@
 {
 
- "rating_exit_enabled": true,
-  "rating_exit_after_install_days": 3,
-  "rating_download_enabled": true,
-  "rating_download_limit": 10,
-  "rating_reshow_days": 1,
-
  // Main
     "banner_enabled_main": false,
     "native_enabled_main": true,
